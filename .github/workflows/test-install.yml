@@ -6,7 +6,7 @@ on:
       tag:
         description: Published release or preview tag
         required: true
-        default: v0.6.8-preview.20261103-rc3
+        default: v0.7.5-preview.rc3
 
 permissions:
   contents: read

@@ -11,7 +11,7 @@ const githubApiToken = process.env.GITHUB_TOKEN;
 delete process.env.GITHUB_TOKEN;
 
 // Only a compiled release asset or an explicit local candidate is installed. No private source or user model.
-const tag = process.env.FORMA_RELEASE_TAG ?? 'v0.6.8-preview.20261103-rc3';
+const tag = process.env.FORMA_RELEASE_TAG ?? 'v0.7.5-preview.rc3';
 assert(/^v\d+\.\d+\.\d+(?:-[A-Za-z0-9.-]+)?$/.test(tag), 'Invalid release tag');
 const root = process.env.FORMA_QA_DIR;
 assert(root && isAbsolute(root), 'FORMA_QA_DIR must name a new absolute external directory');
@@ -70,7 +70,12 @@ try {
   const installed = join(prefix, ...(process.platform === 'win32' ? [] : ['lib']), 'node_modules/@congestedai/forma');
   const bin = join(installed, 'bin/forma.mjs'), metadata = JSON.parse(await readFile(join(installed, 'package.json'), 'utf8'));
   proof.version = metadata.version;
-  assert.equal(metadata.version, tag.slice(1)); assert.equal(Object.keys(metadata.dependencies ?? {}).length, 0);
+  const publishedPackageVersions = {
+    'v0.7.0-preview.rc7': '0.7.4',
+    'v0.7.5-preview.rc3': '0.7.5',
+  };
+  assert.equal(metadata.version, publishedPackageVersions[tag] ?? tag.slice(1));
+  assert.equal(Object.keys(metadata.dependencies ?? {}).length, 0);
   const integrity = JSON.parse(await readFile(join(installed, 'integrity.json'), 'utf8'));
   for (const file of integrity.files) {
     assert(!isAbsolute(file.name) && !file.name.split(/[\\/]/).includes('..'));

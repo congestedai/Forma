@@ -25,7 +25,7 @@ Get-FileHash .\Forma-windows-x64-portable.exe -Algorithm SHA256
 With Node.js 22.12 or newer and npm installed, start this release without an npm account:
 
 ```sh
-npm exec --yes --package=https://github.com/congestedai/Forma/releases/download/v0.7.0-preview.rc7/Forma-cli.tgz -- forma
+npm exec --yes --package=https://github.com/congestedai/Forma/releases/download/v0.7.5-preview.rc3/Forma-cli.tgz -- forma
 ```
 
 This downloads the compiled application and opens it in your default browser. Keep the terminal open while using Alien Forma; Ctrl+C stops the server. Add `--no-open` after `forma` to start without opening a browser automatically.
@@ -35,7 +35,7 @@ An AI assistant with permission to install and start local software can also run
 To keep the command installed for your user, without `sudo`:
 
 ```sh
-npm install --global --prefix "$HOME/.local" https://github.com/congestedai/Forma/releases/download/v0.7.0-preview.rc7/Forma-cli.tgz
+npm install --global --prefix "$HOME/.local" https://github.com/congestedai/Forma/releases/download/v0.7.5-preview.rc3/Forma-cli.tgz
 "$HOME/.local/bin/forma"
 ```
 
@@ -60,7 +60,7 @@ forma --projects-dir
 
 Ctrl+C stops the server. An occupied port is rejected to preserve an existing session. Browser and portable profiles are separate; export your theme library to transfer it. Save projects and keep an external backup before updating.
 
-Version 0.7.4 is a maintenance build in the existing preview channel. Its Windows portable and embedded-Node MCP connection passed targeted package checks. [The exact 0.7.0 CLI passed installation, MCP modeling, capture, export and save/reopen on Linux x64, macOS Intel and Apple Silicon](https://github.com/congestedai/Forma/actions/runs/42731199567). These are basic workflow checks, not certification of every tool or desktop. The CLI runs Alien Forma in a compatible browser. Read the release notes for limitations.
+Version 0.7.5 RC3 is the current GitHub preview. Its Windows portable and the installed CLI passed targeted package checks. [The exact 0.7.0 CLI passed installation, MCP modeling, capture, export and save/reopen on Linux x64, macOS Intel and Apple Silicon](https://github.com/congestedai/Forma/actions/runs/42731199567). These are basic workflow checks, not certification of every tool or desktop. The CLI runs Alien Forma in a compatible browser. Read the release notes for limitations.
 
 ## Interface language
 

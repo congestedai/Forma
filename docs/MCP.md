@@ -23,7 +23,7 @@ Install the command-line package matching your desktop build; see [Installation]
   "mcpServers": {
     "forma": {
       "command": "npx",
-      "args": ["--yes", "--package=https://github.com/congestedai/Forma/releases/download/v0.7.0-preview.rc7/Forma-cli.tgz", "forma", "mcp", "--port", "4173"]
+      "args": ["--yes", "--package=https://github.com/congestedai/Forma/releases/download/v0.7.5-preview.rc3/Forma-cli.tgz", "forma", "mcp", "--port", "4173"]
     }
   }
 }

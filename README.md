@@ -16,9 +16,11 @@ Animation is experimental. For now, the most practical way to set up motion is w
 | Windows x64 portable | Run the executable; Node.js is not required. Preserve the adjacent `Forma-data` folder when updating. |
 | Command-line package (.tgz) | Node.js 22.12 or newer; includes the compiled browser application and MCP bridge. |
 
+**[Alien Forma 0.7.5 RC3 — Shape, finish and share](https://github.com/congestedai/Forma/releases/tag/v0.7.5-preview.rc3)** adds branching ducts, viewport edge finishing, foldable packaging previews and more predictable colored 3MF exports. [Watch the demos](https://congestedai.github.io/Forma/updates/0.7.5.html).
+
 Downloads and `SHA256SUMS.txt` are attached to each [release](https://github.com/congestedai/Forma/releases). **[Alien Forma 0.7.4 Preview — Assemblies in motion](https://github.com/congestedai/Forma/releases/tag/v0.7.0-preview.rc7)** adds a dedicated Animation workspace, joint keyframes, coordinated poses, sampled inspection and a more direct MCP workflow. It also improves complex-assembly opening/editing, camera and selection control, motion captures and everyday project operations.
 
-**Current maintenance build: 0.7.4.** This patch improves MCP discovery and continuity between agents. The Microsoft Store installation includes its own Node runtime for MCP. Check [versions and channels](docs/VERSOES.md). Windows x64 portable and embedded-Node MCP checks passed for 0.7.4. [The original 0.7.0 CLI installation and basic MCP modeling/capture/export/save-reopen checks passed on Linux x64, macOS Intel and Apple Silicon](https://github.com/congestedai/Forma/actions/runs/42731199567).
+**Previous maintenance build: 0.7.4.** This patch improves MCP discovery and continuity between agents. The Microsoft Store installation includes its own Node runtime for MCP. Check [versions and channels](docs/VERSOES.md). Windows x64 portable and embedded-Node MCP checks passed for 0.7.4. [The original 0.7.0 CLI installation and basic MCP modeling/capture/export/save-reopen checks passed on Linux x64, macOS Intel and Apple Silicon](https://github.com/congestedai/Forma/actions/runs/42731199567).
 
 ![Robotic arm in the actual Alien Forma viewport](docs/assets/robot-arm-hero.png)
 

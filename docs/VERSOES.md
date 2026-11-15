@@ -10,17 +10,19 @@ No stable release has been published yet.
 | Channel | Version, updated 11 November 2026 | Download |
 | --- | --- | --- |
 | Microsoft Store, Windows x64 | **0.7.4** (package 0.7.4.0) | [Install from Microsoft Store](https://apps.microsoft.com/detail/9MW9G4MGBXZL) |
-| GitHub preview, portable and CLI | **0.7.4 maintenance build** | [Release downloads and notes](https://github.com/congestedai/Forma/releases/tag/v0.7.0-preview.rc7) |
+| GitHub preview, portable and CLI | **0.7.5 RC3** | [Release downloads and notes](https://github.com/congestedai/Forma/releases/tag/v0.7.5-preview.rc3) |
 
 New previews arrive on **GitHub first**; Store updates follow Microsoft's review and may arrive later. Store availability does not certify every CAD tool or establish a new Stable channel.
 
-Each release includes notes, downloads and `SHA256SUMS.txt`. Current asset names are `Forma-windows-x64-portable.exe` and `Forma-cli.tgz`. The existing 0.7 release tag and download URLs are retained for maintenance updates; installed metadata and SHA256SUMS identify the exact build. Existing names are retained for compatibility.
+Each release includes notes, downloads and `SHA256SUMS.txt`. Current asset names are `Forma-windows-x64-portable.exe` and `Forma-cli.tgz`. The 0.7.5 candidate has its own tag. Earlier 0.7 addresses still point to the previous release. Installed metadata and SHA256SUMS identify the build. Existing names are retained for compatibility.
 
 Notes distinguish checked platforms, measured improvements and known limitations. Performance targets and universal compatibility are not claimed without supporting evidence. The original application source and development history are private.
 
 ## Current preview
 
 Animation is experimental. For now, the most practical way to set up motion is with an AI agent connected through MCP. We are improving manual setup in the interface to make it simpler and more intuitive.
+
+[Alien Forma 0.7.5 RC3](https://github.com/congestedai/Forma/releases/tag/v0.7.5-preview.rc3) adds branching ducts, selection-based edge finishing, folding box templates, face sketches attached to folded panels and improvements to MCP tool guidance and 3MF painting. [Demos and notes](https://congestedai.github.io/Forma/updates/0.7.5.html).
 
 [Alien Forma 0.7.4 Preview](https://github.com/congestedai/Forma/releases/tag/v0.7.0-preview.rc7) introduces Animation, coordinated joints, per-joint keyframes, partial poses, visual deformation and sampled distance inspection. It improves camera/selection control, MCP connection feedback, complex assembly editing/opening, captures and project operations. Exact Windows portable and CLI checks passed. [The original 0.7.0 CLI passed native installation and basic CAD/MCP checks on Linux x64, macOS Intel and Apple Silicon](https://github.com/congestedai/Forma/actions/runs/42731199567). Structural solver components are not included in public downloads. [Update and imagery](https://congestedai.github.io/Forma/updates/0.7.0.html).
 

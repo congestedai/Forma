@@ -49,7 +49,8 @@ try {
     const release = await api.json();
     assert.equal(release.tag_name, tag, 'Release tag mismatch');
     assert(!release.draft, 'Only published release assets are tested by remote runners');
-    const asset = release.assets.find(x => x.name === 'Forma-cli.tgz');
+    const cliNames = ['Forma-cli.tgz', `congestedai-forma-${tag.slice(1)}.tgz`];
+    const asset = release.assets.find(x => cliNames.includes(x.name));
     assert(asset && asset.state === 'uploaded');
     const download = async asset => {
       assert(asset && asset.state === 'uploaded', 'Release asset is not ready');
@@ -60,7 +61,7 @@ try {
     packageBytes = await download(asset);
     assert.equal(`sha256:${sha(packageBytes)}`, asset.digest);
     const sums = (await download(release.assets.find(x => x.name === 'SHA256SUMS.txt'))).toString('utf8');
-    assert(sums.split(/\r?\n/).includes(`${sha(packageBytes)}  Forma-cli.tgz`));
+    assert(sums.split(/\r?\n/).includes(`${sha(packageBytes)}  ${asset.name}`));
     proof.source = 'published-release';
   }
   const tarball = join(root, 'Forma-cli.tgz'); await writeFile(tarball, packageBytes, { flag: 'wx' });

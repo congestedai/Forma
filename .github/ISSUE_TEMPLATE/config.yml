@@ -3,3 +3,6 @@ contact_links:
   - name: Installation and downloads
     url: https://github.com/congestedai/Forma/releases
     about: Check the files and release notes for your version.
+  - name: Privacy and security reports
+    url: https://congestedai.github.io/Forma/SECURITY.html
+    about: Find the private reporting options before sharing sensitive details.

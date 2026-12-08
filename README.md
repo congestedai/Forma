@@ -16,7 +16,7 @@ Animation is experimental. For now, the most practical way to set up motion is w
 | Windows x64 portable | Run the executable; Node.js is not required. Preserve the adjacent `Forma-data` folder when updating. |
 | Command-line package (.tgz) | Node.js 22.12 or newer; includes the compiled browser application and MCP bridge. |
 
-**[Alien Forma 0.7.5 RC3 — Shape, finish and share](https://github.com/congestedai/Forma/releases/tag/v0.7.5-preview.rc3)** adds branching ducts, viewport edge finishing, foldable packaging previews and more predictable colored 3MF exports. [Watch the demos](https://congestedai.github.io/Forma/updates/0.7.5.html).
+**[Alien Forma 0.8.0 — CAD in motion](https://github.com/congestedai/Forma/releases/tag/v0.8.0)** adds local physical textures, formed-shape previews, advanced surfaces and editable keyframes. [See the three-cylinder engine in motion](https://congestedai.github.io/Forma/updates/0.8.0.html).
 
 Downloads and `SHA256SUMS.txt` are attached to each [release](https://github.com/congestedai/Forma/releases). **[Alien Forma 0.7.4 Preview — Assemblies in motion](https://github.com/congestedai/Forma/releases/tag/v0.7.0-preview.rc7)** adds a dedicated Animation workspace, joint keyframes, coordinated poses, sampled inspection and a more direct MCP workflow. It also improves complex-assembly opening/editing, camera and selection control, motion captures and everyday project operations.
 

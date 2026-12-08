@@ -10,14 +10,14 @@ New preview builds will be published on **GitHub first**. Store updates follow M
 
 ## Windows portable
 
-1. Open the [releases](https://github.com/congestedai/Forma/releases) and download `Forma-windows-x64-portable.exe` from the version you want.
+1. Open the [releases](https://github.com/congestedai/Forma/releases) and download `Forma-0.8.0-windows-x64-portable.exe` from the version you want.
 2. Save it in a folder where you have write permission, then run it.
 3. Before updating, close the application. Replace the executable and preserve `Forma-data`, which contains the portable profile and its saved projects.
 
 The current executable has no publisher digital signature. Download it from this official repository and compare its SHA-256 with `SHA256SUMS.txt` in the same release:
 
 ```powershell
-Get-FileHash .\Forma-windows-x64-portable.exe -Algorithm SHA256
+Get-FileHash .\Forma-0.8.0-windows-x64-portable.exe -Algorithm SHA256
 ```
 
 ## macOS and Linux command line
@@ -25,7 +25,7 @@ Get-FileHash .\Forma-windows-x64-portable.exe -Algorithm SHA256
 With Node.js 22.12 or newer and npm installed, start this release without an npm account:
 
 ```sh
-npm exec --yes --package=https://github.com/congestedai/Forma/releases/download/v0.7.5-preview.rc3/Forma-cli.tgz -- forma
+npm exec --yes --package=https://github.com/congestedai/Forma/releases/download/v0.8.0/congestedai-forma-0.8.0.tgz -- forma
 ```
 
 This downloads the compiled application and opens it in your default browser. Keep the terminal open while using Alien Forma; Ctrl+C stops the server. Add `--no-open` after `forma` to start without opening a browser automatically.
@@ -35,7 +35,7 @@ An AI assistant with permission to install and start local software can also run
 To keep the command installed for your user, without `sudo`:
 
 ```sh
-npm install --global --prefix "$HOME/.local" https://github.com/congestedai/Forma/releases/download/v0.7.5-preview.rc3/Forma-cli.tgz
+npm install --global --prefix "$HOME/.local" https://github.com/congestedai/Forma/releases/download/v0.8.0/congestedai-forma-0.8.0.tgz
 "$HOME/.local/bin/forma"
 ```
 

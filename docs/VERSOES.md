@@ -3,30 +3,19 @@
 - **Stable:** tagged `vMAJOR.MINOR.PATCH`, published after distribution validation. `/releases/latest` points to the most recent stable release once one exists.
 - **Preview:** a version with a prerelease suffix, marked **Pre-release**. It can include known limitations and does not automatically replace a stable release.
 
-No stable release has been published yet.
+## Current release
 
-## Microsoft Store and GitHub
-
-| Channel | Version, updated 11 November 2026 | Download |
+| Channel | Version | Download |
 | --- | --- | --- |
-| Microsoft Store, Windows x64 | **0.7.4** (package 0.7.4.0) | [Install from Microsoft Store](https://apps.microsoft.com/detail/9MW9G4MGBXZL) |
-| GitHub preview, portable and CLI | **0.7.5 RC3** | [Release downloads and notes](https://github.com/congestedai/Forma/releases/tag/v0.7.5-preview.rc3) |
+| GitHub, Windows x64 portable and CLI | **0.8.0** | [Release notes and downloads](https://github.com/congestedai/Forma/releases/tag/v0.8.0) |
+| Microsoft Store, Windows x64 | Follows Microsoft certification | [Check current Store availability](https://apps.microsoft.com/detail/9MW9G4MGBXZL) |
 
-New previews arrive on **GitHub first**; Store updates follow Microsoft's review and may arrive later. Store availability does not certify every CAD tool or establish a new Stable channel.
-
-Each release includes notes, downloads and `SHA256SUMS.txt`. Current asset names are `Forma-windows-x64-portable.exe` and `Forma-cli.tgz`. The 0.7.5 candidate has its own tag. Earlier 0.7 addresses still point to the previous release. Installed metadata and SHA256SUMS identify the build. Existing names are retained for compatibility.
-
-Notes distinguish checked platforms, measured improvements and known limitations. Performance targets and universal compatibility are not claimed without supporting evidence. The original application source and development history are private.
-
-## Current preview
-
-Animation is experimental. For now, the most practical way to set up motion is with an AI agent connected through MCP. We are improving manual setup in the interface to make it simpler and more intuitive.
-
-[Alien Forma 0.7.5 RC3](https://github.com/congestedai/Forma/releases/tag/v0.7.5-preview.rc3) adds branching ducts, selection-based edge finishing, folding box templates, face sketches attached to folded panels and improvements to MCP tool guidance and 3MF painting. [Demos and notes](https://congestedai.github.io/Forma/updates/0.7.5.html).
-
-[Alien Forma 0.7.4 Preview](https://github.com/congestedai/Forma/releases/tag/v0.7.0-preview.rc7) introduces Animation, coordinated joints, per-joint keyframes, partial poses, visual deformation and sampled distance inspection. It improves camera/selection control, MCP connection feedback, complex assembly editing/opening, captures and project operations. Exact Windows portable and CLI checks passed. [The original 0.7.0 CLI passed native installation and basic CAD/MCP checks on Linux x64, macOS Intel and Apple Silicon](https://github.com/congestedai/Forma/actions/runs/42731199567). Structural solver components are not included in public downloads. [Update and imagery](https://congestedai.github.io/Forma/updates/0.7.0.html).
+[Alien Forma 0.8.0 — CAD in motion](https://congestedai.github.io/Forma/updates/0.8.0.html) adds physical textures, formed-shape previews, surface tools and editable animation keyframes. The release includes a Windows portable executable, CLI package and SHA-256 checksums. The application source and development history remain private.
 
 ## Previous previews
+
+[Alien Forma 0.7.5 RC3](https://congestedai.github.io/Forma/updates/0.7.5.html) adds branching ducts, viewport edge finishing, and foldable packaging.
+
 
 [0.6.9-preview.20261106](https://github.com/congestedai/Forma/releases/tag/v0.6.9-preview.20261106) adds lighting and material controls, MCP raster tracing, SVG positioning, Sketch reference calibration, Pocket limits, three-point arcs and 3MF inspection. Windows x64 passed portable and CLI smoke tests. [Linux x64 and both macOS architectures passed CLI and browser smoke tests for this exact download](https://github.com/congestedai/Forma/actions/runs/42278917809).
 

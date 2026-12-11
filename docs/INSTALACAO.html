@@ -17,21 +17,21 @@
 <p>New preview builds will be published on <strong>GitHub first</strong>. Store updates follow Microsoft&#39;s review and may arrive later. Check the <a href="VERSOES.html">release channels</a> for current version information. Store, portable and browser profiles are separate: save projects and export themes before switching distributions; do not assume settings or local projects transfer automatically.</p>
 <h2 id="windows-portable">Windows portable</h2>
 <ol>
-<li>Open the <a href="https://github.com/congestedai/Forma/releases">releases</a> and download <code>Forma-0.8.0-windows-x64-portable.exe</code> from the version you want.</li>
+<li>Open the <a href="https://github.com/congestedai/Forma/releases">releases</a> and download <code>Forma-0.8.2-windows-x64-portable.exe</code> from the version you want.</li>
 <li>Save it in a folder where you have write permission, then run it.</li>
 <li>Before updating, close the application. Replace the executable and preserve <code>Forma-data</code>, which contains the portable profile and its saved projects.</li>
 </ol>
 <p>The current executable has no publisher digital signature. Download it from this official repository and compare its SHA-256 with <code>SHA256SUMS.txt</code> in the same release:</p>
-<pre><code class="language-powershell">Get-FileHash .\Forma-0.8.0-windows-x64-portable.exe -Algorithm SHA256
+<pre><code class="language-powershell">Get-FileHash .\Forma-0.8.2-windows-x64-portable.exe -Algorithm SHA256
 </code></pre>
 <h2 id="macos-and-linux-command-line">macOS and Linux command line</h2>
 <p>With Node.js 22.12 or newer and npm installed, start this release without an npm account:</p>
-<pre><code class="language-sh">npm exec --yes --package=https://github.com/congestedai/Forma/releases/download/v0.8.0/congestedai-forma-0.8.0.tgz -- forma
+<pre><code class="language-sh">npm exec --yes --package=https://github.com/congestedai/Forma/releases/download/v0.8.2/congestedai-forma-0.8.2.tgz -- forma
 </code></pre>
 <p>This downloads the compiled application and opens it in your default browser. Keep the terminal open while using Alien Forma; Ctrl+C stops the server. Add <code>--no-open</code> after <code>forma</code> to start without opening a browser automatically.</p>
 <p>An AI assistant with permission to install and start local software can also run this command. MCP then provides the connection for operating the application; see <a href="MCP.html">MCP setup</a>.</p>
 <p>To keep the command installed for your user, without <code>sudo</code>:</p>
-<pre><code class="language-sh">npm install --global --prefix &quot;$HOME/.local&quot; https://github.com/congestedai/Forma/releases/download/v0.8.0/congestedai-forma-0.8.0.tgz
+<pre><code class="language-sh">npm install --global --prefix &quot;$HOME/.local&quot; https://github.com/congestedai/Forma/releases/download/v0.8.2/congestedai-forma-0.8.2.tgz
 &quot;$HOME/.local/bin/forma&quot;
 </code></pre>
 <p>To call <code>forma</code> directly, add <code>$HOME/.local/bin</code> to your shell&#39;s PATH. The short package name <code>@congestedai/forma</code> has <strong>not</strong> been published to the npm registry. These commands use the official GitHub release asset.</p>

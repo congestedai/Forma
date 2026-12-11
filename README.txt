@@ -34,7 +34,7 @@ Additional examples demonstrate foldable 3D boxes, rigid boxes with separate lid
 
 Kraft packaging: AI-finished presentation based on a real native Alien Forma capture. The original viewport image — https://github.com/congestedai/Forma/blob/main/docs/assets/packaging-kraft-viewport.png is also available. This is a digital design example, not a physically validated carton.
 
-The current releases are previews. No stable release has been published yet. Read the release notes for known limitations.
+The current stable GitHub release is Alien Forma 0.8.2. Try the interactive Clicker Tríade MX, watch its assembly and read what changed — https://congestedai.github.io/Forma/updates/0.8.2.html. Read each release note for platform coverage and known limitations.
 
 Interface languages
 

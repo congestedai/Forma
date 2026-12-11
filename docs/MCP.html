@@ -12,19 +12,20 @@
   <main class="doc" id="main">
 <h1 id="use-alien-forma-with-an-mcp-client">Use Alien Forma with an MCP client</h1>
 <h2 id="quick-connection">Quick connection</h2>
-<p>Open Alien Forma, open its MCP panel and copy the connection instructions. Use the port shown in that window. Discover execute (possibly namespaced), request model_guide topic=workflow and model_read, and continue when both succeed. Registration is persistent: do not register again for each task or agent. If tools are absent, check MCP controls, refresh once if supported, and retry discovery; request a new session only if tools remain absent. The terminal /mcp dialog is not a command for Desktop Code chat. Connected alone does not prove that this conversation has native tools. Keep one stdio connection alive throughout the task. Auto mode uses an available Forma window or opens the app when a CAD command needs it, so app/conversation opening order does not matter after registration. On handoff, save and report the returned project path and document/revision/state; the next agent reads the existing document or opens that saved copy before editing.</p>
+<p>On Windows, open the MCP panel of the document you want to share. Choose Codex, Claude Code or Gemini CLI and click <strong>Copy connection</strong>. Forma prepares the local connection and copies the instructions. Paste them into the client. For another desktop client, choose Other client (stdio) and paste the copied configuration into that client.</p>
+<p>Use the status under the button to finish setup. If the client still lacks the tools, reload MCP once where supported. The client should discover <code>execute</code>, then call <code>model_guide</code> with <code>topic=workflow</code> and <code>model_read</code>. Registration persists and refers to the selected Forma window. The stdio bridge requires a client that can start a local process. Gemini CLI respects its folder trust settings.</p>
 <h2 id="windows--microsoft-store">Windows — Microsoft Store</h2>
 <p>Store package <strong>0.7.3.0 or later</strong> includes the forma.exe execution alias and its own Node runtime. It needs neither npm nor an external Node.js installation. Older Store packages still require the separate CLI. After installing the update, open a new terminal and generate the client configuration:</p>
 <pre><code class="language-powershell">forma mcp --print-config claude --port 4173
 </code></pre>
 <p>Replace 4173 with the port shown by the app. The generated Store configuration uses Windows PowerShell to locate the installed package and forward UTF-8 stdio to embedded Node, without opening a second GUI. Register only if missing, then check native tool discovery. In Desktop Code use the MCP controls; in the terminal use /mcp. If a previously opened conversation still exposes no Forma tool after refresh, a new session may be required by that client.</p>
 <h2 id="portable-macos-and-linux">Portable, macOS and Linux</h2>
-<p>Install the command-line package matching your desktop build; see <a href="INSTALACAO.html">Installation</a>. The separate CLI package needs Node.js 22.12 or newer. It can also run without a global install:</p>
+<p>For the separate CLI on macOS and Linux, see <a href="INSTALACAO.html">Installation</a>. Use the version matching your desktop build. The CLI needs Node.js 22.12 or newer and can run without a global install:</p>
 <pre><code class="language-json">{
   &quot;mcpServers&quot;: {
     &quot;forma&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [&quot;--yes&quot;, &quot;--package=https://github.com/congestedai/Forma/releases/download/v0.8.0/congestedai-forma-0.8.0.tgz&quot;, &quot;forma&quot;, &quot;mcp&quot;, &quot;--port&quot;, &quot;4173&quot;]
+      &quot;args&quot;: [&quot;--yes&quot;, &quot;--package=https://github.com/congestedai/Forma/releases/download/v0.8.2/congestedai-forma-0.8.2.tgz&quot;, &quot;forma&quot;, &quot;mcp&quot;, &quot;--port&quot;, &quot;4173&quot;]
     }
   }
 }

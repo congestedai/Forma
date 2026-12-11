@@ -23,8 +23,8 @@ const status = document.querySelector('#motion-status');
 const controls = [...document.querySelectorAll('[data-animation]')];
 const poster = { file: motion.getAttribute('src'), alt: motion.alt };
 const previews = {
-  assembly: { file: '../assets/082/clicker-triade-mx-assembly.gif', alt: 'Montagem animada com os LEDs entrando por baixo da placa', label: 'Montagem do Clicker em reprodução.' },
-  use: { file: '../assets/082/clicker-triade-mx-use.gif', alt: 'Animação das três teclas acionadas e da luz diminuindo', label: 'Demonstração das teclas em reprodução.' },
+  assembly: { file: '../assets/082/clicker-triade-mx-assembly.gif', alt: 'Assembly animation showing the LEDs installed from beneath the circuit board', label: 'Playing the assembly animation.' },
+  use: { file: '../assets/082/clicker-triade-mx-use.gif', alt: 'Animation showing the three keys being pressed and their lights fading', label: 'Playing the key demo.' },
 };
 
 controls.forEach(button => button.addEventListener('click', () => {
@@ -32,7 +32,7 @@ controls.forEach(button => button.addEventListener('click', () => {
   const presentation = previews[action] ?? poster;
   motion.src = presentation.file;
   motion.alt = presentation.alt;
-  status.textContent = presentation.label ?? 'Animação parada.';
+  status.textContent = presentation.label ?? 'Animation stopped.';
   controls.forEach(control => {
     if (control.dataset.animation === 'stop') control.disabled = action === 'stop';
     else control.setAttribute('aria-pressed', String(control === button));

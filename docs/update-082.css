@@ -10,6 +10,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; }
+.icon-defs { position: absolute; overflow: hidden; pointer-events: none; }
 [hidden] { display: none !important; }
 a { color: inherit; text-underline-offset: .22em; }
 a:hover { color: var(--mint); }
@@ -68,6 +69,7 @@ nav a { text-decoration: none; }
 .download.store small { color: #3d5173; }
 .arrow { margin-inline-start: auto; align-self: flex-start; font-size: .9rem; }
 .text-link { display: inline-block; color: var(--mint); font-size: .92rem; }
+.hero-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
 .player, .product { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
 .player:focus-within, .product:focus-within { overflow: visible; }
 .player-header { display: flex; align-items: center; justify-content: space-between; gap: 9px; padding: 10px 14px; min-height: 52px; }
@@ -94,6 +96,21 @@ nav a { text-decoration: none; }
 .workflow h2 { font-size: 1.15rem; letter-spacing: -.014em; margin-bottom: 6px; }
 .workflow p { font-size: .95rem; max-width: 38ch; }
 .split, #novidades { border-top: 1px solid var(--line); padding: 42px 0; }
+.examples, .download-end { border-top: 1px solid var(--line); padding: 42px 0; }
+.section-intro { max-width: 64ch; margin-bottom: 23px; }
+.example-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.example { overflow: hidden; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+.example:focus-within { overflow: visible; }
+.example video, .example img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #0a1215; }
+.example figcaption { padding: 15px 17px 17px; font-size: .94rem; line-height: 1.55; }
+.engine .text-link { margin-top: 15px; }
+.download-end {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .95fr);
+  gap: 22px;
+  align-items: center;
+}
+.download-end .downloads { width: 100%; max-width: 510px; margin: 0; }
 .product { margin-top: 22px; width: min(260px, 100%); }
 .keyboard { position: relative; background: radial-gradient(ellipse at 42% 35%, #38486d 0%, #222d48 45%, #131929 85%); }
 .keyboard img { display: block; width: 100%; height: auto; }
@@ -112,6 +129,7 @@ footer { justify-content: flex-start; border-top: 1px solid var(--line); font-si
 [id] { scroll-margin-top: 83px; }
 @media (max-width: 960px) {
   .hero, .split { grid-template-columns: minmax(0, 1fr); gap: 23px; }
+  .download-end { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .downloads { max-width: 470px; }
   .lead { max-width: 55ch; }
   .split .motion { grid-row: 1; }
@@ -121,8 +139,8 @@ footer { justify-content: flex-start; border-top: 1px solid var(--line); font-si
   .top { align-items: flex-start; flex-direction: column; gap: 9px; padding-block: 10px; }
   nav { gap: 8px 12px; font-size: .84rem; }
   [id] { scroll-margin-top: 88px; }
-  .hero, .split, #novidades { padding: 29px 0; }
-  .workflow, .features { grid-template-columns: 1fr; }
+  .hero, .split, #novidades, .examples, .download-end { padding: 29px 0; }
+  .workflow, .features, .example-grid { grid-template-columns: 1fr; }
   .workflow { gap: 16px; padding-bottom: 25px; }
   .download { gap: 7px; padding: 9px 7px; }
   .download svg { width: 22px; height: 26px; }

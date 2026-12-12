@@ -3,18 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="See Alien Forma 0.8.2 in action. Sketch precise profiles, edit parametric parts, and animate assemblies for your 3D printing projects.">
+  <meta name="description" content="See Alien Forma 0.8.2 in action with 3D printing examples, edit-in-place modeling, localized relief, formed parts, motion studies, and AI-assisted review.">
   <meta property="og:title" content="Alien Forma 0.8.2 · CAD for 3D printing">
   <meta property="og:description" content="Explore the CAD workspace and watch the three-key Clicker Tríade MX come together.">
   <meta property="og:image" content="https://congestedai.github.io/Forma/assets/082/alien-forma-082-cover-en.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://congestedai.github.io/Forma/updates/0.8.2.html">
   <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../update-082.css?v=3">
-  <script src="../update-082.js?v=3" defer></script>
+  <link rel="stylesheet" href="../update-082.css?v=4">
+  <script src="../update-082.js?v=4" defer></script>
   <title>Alien Forma 0.8.2 · CAD for 3D printing</title>
 </head>
 <body>
+  <svg class="icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="store-icon" viewBox="0 0 32 36" fill="none"><path d="M3 10h26l1 23H2L3 10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M10 11V8a6 6 0 0 1 12 0v3" stroke="currentColor" stroke-width="2"/>
+              <path d="M9 17h6v6H9z" fill="#f25022"/><path d="M17 17h6v6h-6z" fill="#7fba00"/><path d="M9 25h6v6H9z" fill="#00a4ef"/><path d="M17 25h6v6h-6z" fill="#ffb900"/></symbol>
+    <symbol id="github-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297a12 12 0 0 0-3.793 23.385c.6.111.82-.261.82-.577v-2.234c-3.338.725-4.043-1.416-4.043-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.419-1.305.762-1.605-2.665-.303-5.467-1.333-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.52 11.52 0 0 1 6.006 0c2.291-1.552 3.297-1.23 3.297-1.23.655 1.652.243 2.873.119 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.625-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.216.694.825.576A12.002 12.002 0 0 0 12 .297Z"/></symbol>
+  </svg>
   <a class="skip" href="#main">Skip to content</a>
   <header class="top">
     <a class="brand" href="../"><img src="../assets/icon.svg" width="28" height="28" alt="">Alien Forma</a>
@@ -33,21 +39,18 @@
         <p class="lead">Draw a profile, shape an editable part, and see how the assembly moves. Work in the editor or give an AI assistant access to the same CAD tools through MCP.</p>
         <div id="downloads" class="downloads" aria-label="Download Alien Forma">
           <a class="download store" href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?hl=en-US">
-            <svg viewBox="0 0 32 36" width="29" height="32" fill="none" aria-hidden="true">
-              <path d="M3 10h26l1 23H2L3 10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
-              <path d="M10 11V8a6 6 0 0 1 12 0v3" stroke="currentColor" stroke-width="2"/>
-              <path d="M9 17h6v6H9z" fill="#f25022"/><path d="M17 17h6v6h-6z" fill="#7fba00"/><path d="M9 25h6v6H9z" fill="#00a4ef"/><path d="M17 25h6v6h-6z" fill="#ffb900"/>
-            </svg>
+            <svg viewBox="0 0 32 36" width="29" height="32" aria-hidden="true"><use href="#store-icon"/></svg>
             <span><strong>Microsoft Store</strong><small>Install on Windows</small></span><span class="arrow" aria-hidden="true">↗</span>
           </a>
           <a class="download" href="https://github.com/congestedai/Forma/releases/tag/v0.8.2">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
-              <path d="M12 .297a12 12 0 0 0-3.793 23.385c.6.111.82-.261.82-.577v-2.234c-3.338.725-4.043-1.416-4.043-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.835 2.807 1.305 3.492.998.108-.776.419-1.305.762-1.605-2.665-.303-5.467-1.333-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.536-1.524.117-3.176 0 0 1.008-.322 3.301 1.23a11.52 11.52 0 0 1 6.006 0c2.291-1.552 3.297-1.23 3.297-1.23.655 1.652.243 2.873.119 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.625-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.216.694.825.576A12.002 12.002 0 0 0 12 .297Z"/>
-            </svg>
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#github-icon"/></svg>
             <span><strong>GitHub Releases</strong><small>0.8.2 Portable &amp; CLI</small></span><span class="arrow" aria-hidden="true">↗</span>
           </a>
         </div>
-        <a class="text-link" href="#movimento">Watch the Clicker assembly ↓</a>
+        <div class="hero-links">
+          <a class="text-link" href="#movimento">Watch the Clicker assembly ↓</a>
+          <a class="text-link" href="#examples">Explore more examples ↓</a>
+        </div>
       </div>
       <figure class="player workspace" id="workspace" aria-labelledby="workspace-title">
         <div class="player-header">
@@ -97,15 +100,110 @@
         <figcaption class="resources"><a href="../assets/082/clicker-triade-mx-assembly.gif">Assembly GIF ↗</a><a href="../assets/082/clicker-triade-mx-use.gif">Key demo GIF ↗</a></figcaption>
       </figure>
     </section>
+    <section id="examples" class="examples" aria-labelledby="examples-title">
+      <div class="section-intro">
+        <h2 id="examples-title">See what you can make.</h2>
+        <p>Explore four projects that take different routes from an editable model to a finished part.</p>
+      </div>
+      <div class="example-grid">
+        <figure class="example">
+          <video class="example-video" width="960" height="540" poster="../assets/082/example-duct.webp" controls muted playsinline preload="none" loading="lazy" aria-label="Modeling a collector with a branched duct">
+            <source src="../assets/082/example-duct.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <h3>Shape a branching duct</h3>
+            <p>Move stations along a branch, adjust its cross-section, and set the wall thickness. The duct stays editable as one operation in the body's history.</p>
+          </figcaption>
+        </figure>
+        <figure class="example">
+          <video class="example-video" width="960" height="540" poster="../assets/082/example-fold.webp" controls muted playsinline preload="none" loading="lazy" aria-label="Foldable box moving from a flat print layout to its assembled shape">
+            <source src="../assets/082/example-fold.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <h3>Preview a flat part assembled</h3>
+            <p>This package starts flat and folds into a box. Use the same workflow to preview a decoration shaped around a curved surface and inspect fit in the assembled pose.</p>
+          </figcaption>
+        </figure>
+        <figure class="example">
+          <video class="example-video" width="960" height="540" poster="../assets/082/example-relief.webp" controls muted playsinline preload="none" loading="lazy" aria-label="Honey Bear can holder and close-up of the raised handle texture">
+            <source src="../assets/082/example-relief.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <h3>Place texture where you need grip</h3>
+            <p>The Honey Bear holder combines surface color, a woven belt, and raised grip on the handle. Select a region and tune its relief depth and edge transition separately from the rest of the part.</p>
+          </figcaption>
+        </figure>
+        <figure class="example">
+          <video class="example-video" width="960" height="540" poster="../assets/082/example-flex.webp" controls muted playsinline preload="none" loading="lazy" aria-label="Socket latch stress map at rest, halfway, and at full travel">
+            <source src="../assets/082/example-flex.mp4" type="video/mp4">
+          </video>
+          <figcaption>
+            <h3>Compare how a latch flexes</h3>
+            <p>See how the deformation and stress map change from rest to full travel. Use the experimental preview with a compatible solver to compare load cases.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="split engine" aria-labelledby="engine-title">
+      <div>
+        <h2 id="engine-title">Follow a four-stroke cycle.</h2>
+        <p>Watch the pistons, crankshaft, and valve train move through two turns of the crankshaft. This three-cylinder study brings together 71 bodies and 23 joints.</p>
+        <a class="text-link" href="../assets/080/i3-700-prancha-tecnica.pdf">Open the engineering drawing ↗</a>
+      </div>
+      <figure class="example">
+        <video class="example-video" width="1280" height="720" poster="../assets/080/i3-700-movimento-poster.png" controls muted playsinline preload="none" loading="lazy" aria-label="Eight-second cutaway animation of the I3 700 engine">
+          <source src="../assets/080/i3-700-ciclo-4-tempos.mp4" type="video/mp4">
+        </video>
+        <figcaption>I3 700 motion study · eight seconds.</figcaption>
+      </figure>
+    </section>
+    <section class="examples" aria-labelledby="review-title">
+      <div class="section-intro">
+        <h2 id="review-title">Review the details before printing.</h2>
+        <p>Inspect clearances, thin walls, and collisions through MCP, then leave feedback attached to the model.</p>
+      </div>
+      <div class="example-grid">
+        <figure class="example">
+          <img src="../assets/082/forma-indicar.png" width="1440" height="900" loading="lazy" alt="A model with numbered red and yellow 3D review markers">
+          <figcaption>
+            <h3>Point to the exact spot</h3>
+            <p>Place a numbered marker on the model and attach a note. An assistant can read the point through MCP and add its own marker so you can find the result.</p>
+          </figcaption>
+        </figure>
+        <figure class="example">
+          <img src="../assets/robot-arm-general-arrangement.png" loading="lazy" alt="Technical drawing sheet with multiple views of a robotic arm">
+          <figcaption>
+            <h3>Get drawings and parts ready to share</h3>
+            <p>Create scaled drawing views for a build or export a 3MF with the part geometry and surface colors for your slicer.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
     <section id="novidades" aria-labelledby="changes-title">
       <h2 id="changes-title">What's new in 0.8.2</h2>
       <div class="features">
         <article><h3>Copy connection</h3><p>Choose Codex, Claude Code, or Gemini CLI in the MCP panel. Forma sets up the local connection and tells you when it's ready or when the client needs to reload its tools. Other local clients can use stdio.</p><a href="../MCP.html">MCP guide ↗</a></article>
         <article><h3>3D review markers</h3><p>Mark a point in one of four colors and add a note. Your assistant can read its position, reply with a marker of its own, and resume the review when the project reopens.</p></article>
-        <article><h3>Manufacturing and inspection</h3><p>Choose where to apply relief, control the transition, and adjust the operation in the history. Use MCP to check clearances, wall thickness, and interference, and explore deformation maps with a compatible solver.</p></article>
+        <article><h3>Edit local relief in history</h3><p>Move or resize one textured region while keeping the other layers. Check its coverage before applying and choose a smooth transition or a sharp boundary.</p></article>
         <article><h3>Large projects</h3><p>Forma reuses valid results when you reopen a project or edit an operation. The operation history stays editable.</p></article>
       </div>
-      <p class="qualification">The Clicker animations are a digital demonstration. Structural analysis is experimental and requires a compatible solver.</p>
+      <p class="qualification">The Clicker animations are a digital demonstration.</p>
+    </section>
+    <section id="get-forma" class="download-end" aria-labelledby="download-title">
+      <div>
+        <h2 id="download-title">Download Alien Forma.</h2>
+        <p>Install from the Microsoft Store or get the 0.8.2 portable build and CLI on GitHub.</p>
+      </div>
+      <div class="downloads" aria-label="Download Alien Forma">
+        <a class="download store" href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?hl=en-US">
+          <svg viewBox="0 0 32 36" width="29" height="32" aria-hidden="true"><use href="#store-icon"/></svg>
+          <span><strong>Microsoft Store</strong><small>Install on Windows</small></span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="download" href="https://github.com/congestedai/Forma/releases/tag/v0.8.2">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><use href="#github-icon"/></svg>
+          <span><strong>GitHub Releases</strong><small>0.8.2 Portable &amp; CLI</small></span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </section>
   </main>
   <footer><a href="../">Alien Forma · CongestedAI</a><a href="https://www.patreon.com/FormaCAD">Patreon ↗</a><a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?hl=en-US">Microsoft Store ↗</a><a href="../VERSOES.html">Release channels ↗</a></footer>

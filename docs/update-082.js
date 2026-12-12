@@ -19,6 +19,7 @@ document.addEventListener('keydown', event => {
 });
 
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const exampleVideos = [...document.querySelectorAll('.example-video')];
 const clips = {
   timeline: {
     asset: 'workspace-timeline',
@@ -73,6 +74,7 @@ const players = [...document.querySelectorAll('.player')].map(panel => {
 
   player.play = async () => {
     players.forEach(other => { if (other !== player) other.remotePause(); });
+    exampleVideos.forEach(example => example.pause());
     if (!video.hasAttribute('src')) video.src = '../assets/082/' + clips[selected.dataset.preview].asset + '.mp4';
     try {
       await video.play();
@@ -108,10 +110,14 @@ const players = [...document.querySelectorAll('.player')].map(panel => {
 });
 
 function autoplay() {
+  if (document.hidden) {
+    exampleVideos.forEach(video => video.pause());
+  }
   if (reducedMotion.matches || document.hidden) {
     players.forEach(player => player.remotePause());
     return;
   }
+  if (exampleVideos.some(video => !video.paused)) return;
   const visible = players.find(player => player.visible && player.auto);
   if (visible?.video.paused) void visible.play();
 }
@@ -119,12 +125,20 @@ function autoplay() {
 const observer = new IntersectionObserver(entries => {
   for (const entry of entries) {
     const player = players.find(player => player.video === entry.target);
-    player.visible = entry.isIntersecting && entry.intersectionRatio >= 0.5;
-    if (!player.visible) player.remotePause();
+    const visible = entry.isIntersecting && entry.intersectionRatio >= 0.5;
+    if (player) player.visible = visible;
+    if (!visible) entry.target.pause();
   }
   autoplay();
 }, { threshold: 0.5 });
 
 players.forEach(player => observer.observe(player.video));
+exampleVideos.forEach(video => {
+  observer.observe(video);
+  video.addEventListener('play', () => {
+    players.forEach(player => player.remotePause());
+    exampleVideos.forEach(other => { if (other !== video) other.pause(); });
+  });
+});
 document.addEventListener('visibilitychange', autoplay);
 reducedMotion.addEventListener('change', autoplay);

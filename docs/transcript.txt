@@ -1,0 +1,42 @@
+ALIEN FORMA    /    0.9.0    /    SOLAR
+
+Film transcript    •    60 seconds
+Music and sound effects. No spoken dialogue.
+
+00:00   [Electronic pulse and three clicks] 32 bodies. Three keys. One click.
+
+00:03   The camera pulls back to reveal Alien Forma 0.9.0 for Windows.
+
+00:07   Inside the case, the board, piezo disc and battery move into place.
+
+00:11   The plate comes down. Four M2 screws turn into their seats.
+
+00:14   Blue switches drop into the plate. The caps follow.
+
+00:17   The Product panel separates 18 purchased items from six fabricated ones.
+
+00:20   The wheels move beside the RC car. Each wheel stays together as one unit.
+
+00:24   The wheels move out from the car in an exploded view.
+
+00:27   The four wheels return in sequence.
+
+00:30   The orange car follows a 90° turn on a gray test track.
+
+00:34   Three pistons move. Do the rods stay aligned with the pins?
+
+00:38   576 poses per cylinder. Peak offset falls from 0.0696 to 0.0063 mm.
+
+00:42   A rectangle marks the relief area. The editor checks the sampled wall.
+
+00:46   The view moves under a can holder to reveal its sliding vent.
+
+00:49   The can lifts out of the yellow barrel.
+
+00:52   The Sketcher shows four mounting holes and the selected circle’s radius.
+
+00:55   An MCP assistant can check the fit.
+
+00:57   Alien Forma 0.9.0 for Windows. [Music fades]
+
+Explore Alien Forma at https://congestedai.github.io/Forma/

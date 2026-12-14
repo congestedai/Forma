@@ -8,7 +8,7 @@ This repository contains official downloads, release notes, documentation, issue
 
 Downloads
 
-Animation is experimental. For now, the most practical way to set up motion is with an AI agent connected through MCP. We are improving manual setup in the interface to make it simpler and more intuitive.
+Animation is experimental. Edit studies and keyframes in Animation, or connect an MCP assistant to inspect sampled motion.
 
 | Distribution | Requirements |
 | --- | --- |
@@ -34,7 +34,9 @@ Additional examples demonstrate foldable 3D boxes, rigid boxes with separate lid
 
 Kraft packaging: AI-finished presentation based on a real native Alien Forma capture. The original viewport image — https://github.com/congestedai/Forma/blob/main/docs/assets/packaging-kraft-viewport.png is also available. This is a digital design example, not a physically validated carton.
 
-The current stable GitHub release is Alien Forma 0.8.2. Try the interactive Clicker Tríade MX, watch its assembly and read what changed — https://congestedai.github.io/Forma/updates/0.8.2.html. Read each release note for platform coverage and known limitations.
+The current stable GitHub release is Alien Forma 0.9.0. Watch the Solar launch film, explore grouped assemblies and try the editable Solar Reducer — https://congestedai.github.io/Forma/#sample. Download the portable, CLI and project kit — https://github.com/congestedai/Forma/releases/tag/v0.9.0.
+
+Previous release 0.8.2. Try the interactive Clicker Tríade MX, watch its assembly and read what changed — https://congestedai.github.io/Forma/updates/0.8.2.html. Read each release note for platform coverage and known limitations.
 
 Interface languages
 

@@ -13,32 +13,32 @@
   <main class="doc" id="main">
 <h1 id="install-and-update-alien-forma">Install and update Alien Forma</h1>
 <h2 id="windows--microsoft-store">Windows — Microsoft Store</h2>
-<p><a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af090_web_install">Download Alien Forma from Microsoft Store</a>.</p>
+<p><a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af091_web_install">Download Alien Forma from Microsoft Store</a>.</p>
 <p>Use Microsoft Store to install and manage updates. The current Store package includes the <code>forma.exe</code> execution alias and uses its embedded Node runtime for MCP; a separate Node.js/npm installation is not needed for this Store connection. See the <a href="MCP.html">MCP guide</a>.</p>
 <p>New preview builds will be published on <strong>GitHub first</strong>. Store updates follow Microsoft&#39;s review and may arrive later. Check the <a href="VERSOES.html">release channels</a> for current version information. Store, portable and browser profiles are separate: save projects and export themes before switching distributions; do not assume settings or local projects transfer automatically.</p>
 <h2 id="windows-portable">Windows portable</h2>
 <ol>
-<li>Download <a href="https://github.com/congestedai/Forma/releases/download/v0.9.0/Forma-0.9.0-windows-x64-portable.exe">the unsigned v0.9.0 portable for Windows x64</a> or choose <a href="https://github.com/congestedai/Forma/releases">another release</a>.</li>
+<li>Download <a href="https://github.com/congestedai/Forma/releases/download/v0.9.1/Forma-0.9.1-windows-x64-portable.exe">the unsigned v0.9.1 portable for Windows x64</a> or choose <a href="https://github.com/congestedai/Forma/releases">another release</a>.</li>
 <li>Save it in a folder where you have write permission, then run it.</li>
 <li>Before updating, close the application. Replace the executable and preserve <code>Forma-data</code>, which contains the portable profile and its saved projects.</li>
 </ol>
 <p>The current executable has no publisher digital signature. Download it from this official repository and compare its SHA-256 with <code>SHA256SUMS.txt</code> in the same release:</p>
-<pre><code class="language-powershell">Get-FileHash .\Forma-0.9.0-windows-x64-portable.exe -Algorithm SHA256
+<pre><code class="language-powershell">Get-FileHash .\Forma-0.9.1-windows-x64-portable.exe -Algorithm SHA256
 </code></pre>
 <h2 id="macos-and-linux-command-line">macOS and Linux command line</h2>
 <p>With Node.js 22.12 or newer and npm installed, start this release without an npm account:</p>
-<pre><code class="language-sh">npm exec --yes --package=https://github.com/congestedai/Forma/releases/download/v0.9.0/congestedai-forma-0.9.0.tgz -- forma
+<pre><code class="language-sh">npm exec --yes --package=https://github.com/congestedai/Forma/releases/download/v0.9.1/congestedai-forma-0.9.1.tgz -- forma
 </code></pre>
 <p>This downloads the compiled application and opens it in your default browser. Keep the terminal open while using Alien Forma; Ctrl+C stops the server. Add <code>--no-open</code> after <code>forma</code> to start without opening a browser automatically.</p>
 <p>An AI assistant with permission to install and start local software can also run this command. MCP then provides the connection for operating the application; see <a href="MCP.html">MCP setup</a>.</p>
 <p>To keep the command installed for your user, without <code>sudo</code>:</p>
-<pre><code class="language-sh">npm install --global --prefix &quot;$HOME/.local&quot; https://github.com/congestedai/Forma/releases/download/v0.9.0/congestedai-forma-0.9.0.tgz
+<pre><code class="language-sh">npm install --global --prefix &quot;$HOME/.local&quot; https://github.com/congestedai/Forma/releases/download/v0.9.1/congestedai-forma-0.9.1.tgz
 &quot;$HOME/.local/bin/forma&quot;
 </code></pre>
 <p>To call <code>forma</code> directly, add <code>$HOME/.local/bin</code> to your shell&#39;s PATH. The short package name <code>@congestedai/forma</code> has <strong>not</strong> been published to the npm registry. These commands use the official GitHub release asset.</p>
 <h2 id="install-a-downloaded-package">Install a downloaded package</h2>
-<p>Requires Node.js 22.12 or newer. Download <a href="https://github.com/congestedai/Forma/releases/download/v0.9.0/congestedai-forma-0.9.0.tgz"><code>congestedai-forma-0.9.0.tgz</code></a> from a <a href="https://github.com/congestedai/Forma/releases">release</a>, then run:</p>
-<pre><code class="language-sh">npm install -g ./congestedai-forma-0.9.0.tgz
+<p>Requires Node.js 22.12 or newer. Download <a href="https://github.com/congestedai/Forma/releases/download/v0.9.1/congestedai-forma-0.9.1.tgz"><code>congestedai-forma-0.9.1.tgz</code></a> from a <a href="https://github.com/congestedai/Forma/releases">release</a>, then run:</p>
+<pre><code class="language-sh">npm install -g ./congestedai-forma-0.9.1.tgz
 forma
 </code></pre>
 <p>The package contains the compiled application and serves its interface on localhost. No CAD compilation is required. In PowerShell, the command can also be called as <code>forma.cmd</code>.</p>

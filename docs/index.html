@@ -1,30 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#120b07">
-<title>Alien Forma 0.9.0 · Inside a click</title>
-<meta name="description" content="Design in parametric CAD, animate an assembly and check the motion. Explore a three-key clicker, an RC car, a three-cylinder engine and a can holder in Alien Forma for Windows.">
-<meta property="og:title" content="Alien Forma 0.9.0 — Inside a click">
-<meta property="og:description" content="Watch a minute of real CAD, then try a two-gear project with 481 measured positions.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://congestedai.github.io/Forma/media/share.jpg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta property="og:url" content="https://congestedai.github.io/Forma/">
-<meta property="og:image:alt" content="32 bodies. Three keys. One click. An illustration of a blue clicker in the light of an amber eclipse.">
-<link rel="icon" href="forma.svg" type="image/svg+xml">
-<link rel="stylesheet" href="solar.css">
-<script defer src="keys.js"></script>
-<script defer src="trace.js"></script>
-<script defer src="reduction.js"></script>
-<script defer src="story.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alien Forma 0.9.1 — Take the turn</title>
+<meta name="description" content="Replay a build from the first sketch, trace a corner in 3D and test a spring under load. Explore parametric CAD with Alien Forma 0.9.1.">
+<meta property="og:title" content="Alien Forma 0.9.1 — Take the turn"><meta property="og:description" content="An RC car, 97 construction steps and one very tight corner. Try the motion study.">
+<meta property="og:image" content="https://congestedai.github.io/Forma/turn/cover.jpg"><meta property="og:type" content="website"><meta property="og:url" content="https://congestedai.github.io/Forma/">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b0e11">
+<link rel="icon" href="forma.svg"><link rel="stylesheet" href="turn/style.css">
 <meta name="google-site-verification" content="eXgbt7R0pWmjMIJVy9_mA4pY1mtOLjQKsbIkHTUly4A">
 <meta name="msvalidate.01" content="6A070166E39FBDC0B72148524738E3A6">
-<link rel="canonical" href="https://congestedai.github.io/Forma/">
+<link rel="canonical" href="https://congestedai.github.io/Forma/solar.html">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,12 +42,12 @@
         "macOS",
         "Linux"
       ],
-      "softwareVersion": "0.9.0",
+      "softwareVersion": "0.9.1",
       "description": "Local parametric CAD with modelling, drawings, painting and textures. Compatible AI assistants can use native tools through MCP. Windows app; macOS and Linux use the CLI with a supported browser. Free for personal, non-commercial use; commercial use follows the linked terms.",
       "url": "https://congestedai.github.io/Forma/",
       "downloadUrl": "https://github.com/congestedai/Forma/releases",
       "installUrl": "https://apps.microsoft.com/detail/9MW9G4MGBXZL",
-      "image": "https://congestedai.github.io/Forma/media/share.jpg",
+      "image": "https://congestedai.github.io/Forma/turn/cover.jpg",
       "screenshot": "https://congestedai.github.io/Forma/media/studio-full.png",
       "license": "https://github.com/congestedai/Forma/blob/main/LICENSE.txt",
       "publisher": {
@@ -83,183 +69,44 @@
   ]
 }
 </script>
-<script defer src="campaign.js"></script>
-</head>
-<body id="start">
-<a class="skip" href="#main">Skip to the release</a>
-<header class="top"><div class="wrap topline">
-<a class="brand" href="#start" aria-label="Alien Forma home"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40"><path fill="#ffb125" d="M0 0h32l8 8v32H9l-9-9Z"/><path fill="#1c0a00" d="M11 9h19v5H17v4h10l-4 5h-6v8h-6Z"/></svg><span><small>ALIEN</small>FORMA</span></a>
-<nav aria-label="Explore 0.9.0"><a href="#film">Film</a><a href="#keys">Clicker</a><a href="#garage">RC car</a><a href="#engine">Engine</a><a href="#studio">Editor</a><a href="#sample">Project</a><a href="#agent">MCP</a></nav>
-<a class="pill" href="#downloads">Get Forma <span aria-hidden="true">↘</span></a>
-</div></header>
+
+<script defer src="turn/motion.js"></script><script defer src="campaign.js"></script></head>
+<body id="start"><a href="#main" class="skip">Skip to the release</a>
+<header><div class="wrap bar"><a class="brand" href="#start" aria-label="Alien Forma home"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40"><path fill="#ff793d" d="M0 0h32l8 8v32H9l-9-9Z"/><path fill="#1c0a00" d="M11 9h19v5H17v4h10l-4 5h-6v8h-6Z"/></svg><span><small>ALIEN</small>FORMA</span></a><nav><a href="#film">Film</a><a href="#build">Build</a><a href="#motion">Motion lab</a><a href="#contact">Contact</a><a href="MCP.html">MCP</a></nav><a class="get" href="#downloads">Get Forma ↘</a></div></header>
 <main id="main">
-<section class="opening" aria-labelledby="headline">
-<div class="art" role="img" aria-label="Campaign illustration of a three-key clicker with an amber eclipse behind it"></div>
-<div class="wrap lead">
-<div class="version"><i></i> ALIEN FORMA &nbsp; / &nbsp; 0.9.0</div>
-<h1 id="headline">32 bodies.<br>Three keys.<br><em>One click.</em></h1>
-<p>Design a part, animate the assembly and check how it moves. Parametric CAD for Windows, with tools for you and your AI assistant.</p>
-<div class="playlinks"><a href="#film" class="play"><video class="tease" tabindex="-1" muted playsinline aria-hidden="true" poster="media/tease.jpg" src="media/tease.mp4" preload="metadata"></video><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l13 8-13 8Z"/></svg>Watch the film <b>01:00</b></a><a href="#keys">Try the keys <span aria-hidden="true">↓</span></a></div>
-<div class="getpair">
-<a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af090_web_top"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#f25323" d="M1 1h14v14H1z"/><path fill="#82bb06" d="M17 1h14v14H17z"/><path fill="#04a5f0" d="M1 17h14v14H1z"/><path fill="#ffba08" d="M17 17h14v14H17z"/></svg><span><small>Get it from</small>Microsoft Store</span></a>
-<a href="https://github.com/congestedai/Forma/releases/download/v0.9.0/Forma-0.9.0-windows-x64-portable.exe"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M16 1v20M8 13l8 8 8-8M3 21v8h26v-8"/></svg><span><small>x64 · unsigned</small>Portable .exe</span></a>
-</div>
-<small class="linksnote">Free for personal, non-commercial use. <a style="text-decoration:underline" href="https://github.com/congestedai/Forma/releases/tag/v0.9.0">Release notes &amp; SHA-256</a></small>
-</div>
-<span class="credit">TRIAD MX &nbsp; / &nbsp; COVER ILLUSTRATION</span>
-</section>
-<section class="wrap intro" id="film">
-<div class="linehead"><h2>From the desk to the track.</h2><span class="mono">RELEASE FILM &nbsp; / &nbsp; 60 S</span></div>
-<div class="filmframe"><video class="demo" id="feature" title="Alien Forma 0.9.0 release film" muted playsinline controls loop preload="none" poster="media/film.jpg" src="media/film.mp4"><track kind="captions" srclang="en" label="English" data-file="captions.vtt">Your browser cannot play this film. <a href="media/film.mp4">Open the video file</a>.</video></div>
-<div class="strip" id="chapters" aria-label="Jump to a chapter"><button data-at="0">00:00 <b>Clicker</b></button><button data-at="17">00:17 <b>Parts</b></button><button data-at="30">00:30 <b>Motion</b></button><button data-at="42">00:42 <b>Relief</b></button><button data-at="52">00:52 <b>Sketcher</b></button></div>
-<div class="sub"><span>Captured in Alien Forma with the Solar Storm theme. Music and titles added in editing.</span><a href="transcript.txt">Film transcript ↗</a></div>
-</section>
-<section class="block" id="keys">
-<div class="wrap">
-<div class="sectionno"><span>01</span> Triad MX &nbsp;/&nbsp; WORKBENCH</div>
-<div class="duo">
-<div class="explain">
-<h2>What moves<br>under a key?</h2>
-<p>Choose a key to replay its stroke. Watch the blue stem and its cap move together while the plate stays still.</p>
-<div id="pad" class="pad" aria-label="Choose a key">
-<button data-key="0" aria-label="Pulse"><svg viewBox="0 0 52 30" aria-hidden="true"><path d="M3 15h12l5-9 10 18 6-9h13"/></svg>Pulse</button>
-<button data-key="1" aria-label="Bolt"><svg viewBox="0 0 52 30" aria-hidden="true"><path d="M29 2L16 16h10l-3 12 14-15H26Z"/></svg>Bolt</button>
-<button data-key="2" aria-label="Target"><svg viewBox="0 0 52 30" aria-hidden="true"><path d="M13 10V4h7m12 0h7v6m0 10v6h-7m-12 0h-7v-6"/><circle cx="26" cy="15" r="2"/></svg>Target</button>
-<button data-key="3" aria-label="All keys"><svg viewBox="0 0 52 30" aria-hidden="true"><path d="M10 8v14M26 8v14M42 8v14"/></svg>All</button>
-</div>
-<div class="readouts" aria-hidden="true"><div>Pulse <b>0.00</b><i></i></div><div>Bolt <b>0.00</b><i></i></div><div>Target <b>0.00</b><i></i></div></div>
-<p class="hint">Travel in millimeters from the study keyframes. Each full stroke is 4 mm. Replay runs in slow motion.</p><span role="status" class="sr" id="keyStatus"></span>
-</div>
-<figure class="keyframe"><video class="demo" id="switch" muted playsinline preload="none" poster="media/switch.jpg" src="media/switch.mp4" aria-label="A row of three blue keys press individually and together" loop></video>
-<figcaption><button class="control" data-player="switch">Play</button><span>SWITCH STUDY &nbsp; / &nbsp; 06.60 S</span></figcaption></figure>
-</div>
-<div class="stage" id="movimento">
-<div class="linehead"><h3>Build it from the inside.</h3><span class="mono">ASSEMBLY &nbsp; / &nbsp; 17.60 S</span></div>
-<video class="demo" muted playsinline loop controls preload="none" id="assembly" aria-label="Electronics, lower cover, switch plate, screws and keycaps enter in order" poster="media/assembly.jpg" src="media/assembly.mp4"></video>
-<div class="strip" id="steps" aria-label="Jump to assembly step"><button data-at="0">01 <b>Electronics</b></button><button data-at="7.5">02 <b>Plate</b></button><button data-at="10.05">03 <b>Screws</b></button><button data-at="12.1">04 <b>Switches</b></button><button data-at="15">05 <b>Keycaps</b></button></div>
-</div>
-<div class="notegrid"><h3>Count what you need to buy.</h3><p>32 solid bodies describe the clicker. Eight extra helpers define motion. Group the bodies into physical items and you get six to make and eighteen to buy. Three LEDs can share one order line.</p></div>
-</div></section><section class="block garage" id="garage"><div class="wrap">
-<div class="sectionno"><span>02</span> Forma RC 09 &nbsp;/&nbsp; MOTION</div>
-<div class="splithead"><h2>Four wheels.<br>Four ways to look.</h2><p>A single wheel takes seven bodies to describe. Keep the tire, rim and hardware together while you rearrange the 81-body car. Switch studies to see the same parts work as a vehicle.</p></div>
-<div class="viewer">
-<div class="choose" id="carControls" role="group" aria-label="Select a car study">
-<button data-clip="tray" aria-pressed="false">01 <b>Lay out</b></button>
-<button data-clip="disassembly" aria-pressed="false">02 <b>Explode</b></button>
-<button data-clip="rebuild" aria-pressed="false">03 <b>Assemble</b></button>
-<button data-clip="drive" aria-pressed="true">04 <b>Drive</b></button>
-</div>
-<video class="demo" id="car" muted playsinline controls loop preload="none" src="media/drive.mp4" poster="media/drive.jpg" aria-label="RC car follows a right-angle turn"></video>
-<div class="sub"><p id="carCaption" aria-live="polite">Follow a guided camera along an 800 mm route with a 90° turn. Wheel rotation follows the prescribed path.</p><span>81 BODIES &nbsp; / &nbsp; 5 GROUPS</span></div>
-</div></div></section>
-<section class="block engine" id="engine"><div class="wrap">
-<div class="sectionno"><span>03</span> I3 &nbsp;/&nbsp; MEASUREMENT</div>
-<div class="splithead"><h2>The miss between<br>keyframes.</h2><p>The center of a connecting rod should follow its pin. We sampled the distance between them every 1.25° for two revolutions. Increasing the number of keys on nine tracks brought the peak below our 0.01 mm target.</p></div>
-<div class="lab">
-<figure class="machine"><video id="motor" class="demo" muted playsinline loop preload="none" poster="media/engine.jpg" src="media/engine.mp4" aria-label="Three pistons move as a crankshaft turns in the revised study"></video><figcaption><button class="control" data-player="motor">Play</button><span>REVISED &nbsp; / &nbsp; 720° IN 8 S</span></figcaption></figure>
-<div class="graph">
-<div class="compare"><div><small>109 KEYS</small><strong>0.0696</strong> mm</div><span aria-hidden="true">→</span><div><small>361 KEYS</small><strong>0.0063</strong> mm</div></div>
-<p class="hint">Peak sampled offset across all three cylinders</p>
-<div class="choose" id="cylinders" role="group" aria-label="Cylinder to inspect"><button data-cyl="0" aria-pressed="false">Cyl. 1</button><button data-cyl="1" aria-pressed="true">Cyl. 2</button><button data-cyl="2" aria-pressed="false">Cyl. 3</button></div>
-<div class="chart" id="chart">
-<svg id="plot" role="img" aria-label="Original and revised rod offset in millimeters. All revised samples fall under the 0.01 mm line." viewBox="0 0 576 180" preserveAspectRatio="none"><g stroke="#644737" stroke-width="1"><path d="M0 20H576 M0 65H576 M0 110H576 M0 155H576 M0 179H576"/></g><path stroke="#ffe8be" stroke-width="1.2" d="M0 157.5h576" stroke-dasharray="4 4"/><path class="before" fill="none" stroke-width="1.2"/><path class="after" fill="none" stroke-width="2"/><path id="hair" d="M0 0V180" stroke="white" stroke-width="2"/></svg>
-<input aria-label="Engine pose" id="pose" type="range" min="0" max="575" value="0" step="1">
-</div>
-<div class="plotdatos"><b class="before">Original <span id="old">0.0000</span></b><b class="after">Revised <span id="new">0.0000</span></b><span>mm</span></div>
-<div class="plottools"><output id="degrees" for="pose">0.00°</output><button id="worst">Jump to original peak ↗</button></div>
+<section class="hero"><div class="wrap lead">
+<div class="art"><div class="ruler"></div><span class="fig">FIG. 01 &nbsp; / &nbsp; RC–09</span>
+<img fetchpriority="high" src="turn/assembled.webp" alt="An orange single-seat RC race car with exposed wheels and a tall rear wing">
+<img id="draft" src="turn/lines.webp" alt=""><button id="switch" aria-pressed="false">↹ &nbsp; Show linework</button></div>
+<div class="copy"><div class="tag">Alien Forma &nbsp; / &nbsp; 0.9.1</div><h1>Take the<br><em>turn.</em></h1>
+<p>Build an RC car from a sketch. Give it 0.80 seconds to clear a corner. What would you change if it slid?</p>
+<div class="actions"><a id="play" href="#film">▶ &nbsp; Watch the film &nbsp; <small>0:52</small></a><a href="#motion">Try the study ↓</a></div>
 </div></div>
-<div class="sub"><p>Drag across the plot or use the arrow keys to inspect 576 poses per cylinder. This compares two animations of the same geometry. It measures point alignment, without predicting real bearing clearance or loads.</p><a href="media/I3-cycle.csv" download>Download data · CSV ↓</a></div>
+<div class="wrap dock"><div><b>Parametric CAD</b><span>Free for personal, non-commercial use</span></div><a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af091_web_top"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#f25323" d="M1 1h14v14H1z"/><path fill="#82bb06" d="M17 1h14v14H17z"/><path fill="#04a5f0" d="M1 17h14v14H1z"/><path fill="#ffba08" d="M17 17h14v14H17z"/></svg><span><small>Get it from</small>Microsoft Store</span></a><a href="https://github.com/congestedai/Forma/releases/download/v0.9.1/Forma-0.9.1-windows-x64-portable.exe"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M16 1v20M8 13l8 8 8-8M3 21v8h26v-8"/></svg><span><small>x64 · unsigned</small>Portable .exe</span></a></div></section>
+<div class="wrap">
+<section id="film"><div class="tag">01 &nbsp; / &nbsp; Launch film</div><div class="pair"><h2>Will it hold?</h2><p>Watch the assembly take shape, then follow the car into a 90° turn. One change to the timing makes the difference.</p></div>
+<video controls playsinline preload="none" poster="turn/cover.jpg" src="turn/turn.mp4"><track default kind="captions" srclang="en" label="English" src="turn/turn.vtt"></video>
+<div class="chapters"><button data-at="0">00:00 &nbsp; The turn</button><button data-at="6">00:06 &nbsp; Construction</button><button data-at="16">00:16 &nbsp; Paint</button><button data-at="20">00:20 &nbsp; Bend</button><button data-at="28">00:28 &nbsp; Charts</button><button data-at="36">00:36 &nbsp; Comparison</button></div></section>
+<section id="build"><div class="tag">02 &nbsp; / &nbsp; Construction replay</div><div class="pair"><h2>Back to the<br>first sketch.</h2><p>Forma reads the operations already in the project. Choose the bodies, set the pace, and cut to the Sketcher when a profile matters. Export a clean time-lapse or keep the editor in frame.</p></div>
+<div class="replay"><video src="turn/build.mp4" muted loop playsinline controls preload="none" poster="turn/build.jpg" aria-label="Time-lapse of the orange car built from its history"></video><aside><div><strong>97</strong>construction steps</div><div><strong>81</strong>CAD bodies</div><div><strong>25,674</strong>triangles in the sampled mesh</div></aside></div>
+<div class="twins"><article><video muted playsinline loop controls preload="none" src="turn/paint.mp4" aria-label="Changing the paint on the car shell"></video><h3>Paint the shell</h3><p>Keep the wheel assemblies in view while you try three finishes on the monocoque.</p></article>
+<article><video muted playsinline loop controls preload="none" src="turn/bend.mp4" aria-label="Bending the wing through 65 degrees"></video><h3>Fold the wing</h3><p>Preview a 65° bend across a 13 mm zone. Return to the flat part to edit its profile.</p></article></div></section></div>
+<section id="motion"><div class="wrap"><div class="tag">03 &nbsp; / &nbsp; Motion lab</div><div class="pair"><h2>Follow one point.</h2><p>Slide through a four-second run. Travel follows the curve. Displacement measures the straight line back to the start. Both come from the same point on the car.</p></div>
+<div class="plot"><div class="track"><svg viewBox="0 0 320 283" aria-label="Top view of the arc and straight-line displacement" role="img"><path d="M35 18V248H286" stroke="#bbbdb6" fill="none" stroke-dasharray="2 6"/><path id="road" stroke="#dadad3" stroke-width="44" stroke-linecap="round" fill="none"/><path id="lane" stroke="#7b7d78" stroke-dasharray="5 5" fill="none"/><path id="covered" stroke="#00816b" stroke-width="3" fill="none"/><line id="chord" x1="35" y1="248" stroke="#3f65c7" stroke-width="2" stroke-dasharray="4 3"/><circle cx="35" cy="248" r="4"/><g id="car"><path d="M-10-5H8L15-2V2L8 5H-10Z" fill="#f65a17" stroke="#542000"/><path d="M-13-9V9M-9-8h6m-6 16h6M6-8h5M6 8h5M14-7V7" stroke="#161a1c" stroke-width="4"/><ellipse rx="4" ry="2"/></g></svg></div>
+<div class="data"><div class="readouts"><span>Travel<b id="mm"></b></span><span>Displacement<b id="ch"></b></span><span>Speed<b id="speed"></b></span></div>
+<svg viewBox="0 0 640 235" role="img" aria-label="Travel and displacement in millimeters, speed in millimeters per second"><path d="M4 8H636M4 65H636M4 122H636M4 179H636" stroke="#cecec6"/><g id="curves" fill="none" stroke-width="3"/><path id="cursor" d="M0 0V186" stroke="black"/><g font-size="18" font-family="monospace"><text x="3" y="215">0 s</text><text x="301" y="215">2 s</text><text x="600" y="215">4 s</text></g></svg>
+<div class="controls"><button id="run">Play</button><input id="time" aria-label="Position in study" type="range" min="0" max="120" value="72"><output id="clock"></output></div>
+</div></div><div class="under">121 displayed samples · Distance scale 0–800 mm · Speed scale 0–300 mm/s <a href="turn/motion.csv" download>Download CSV ↓</a></div>
+<div class="pair calc"><div><h3>Can you save the turn?</h3><p>Now try a faster run from rest. Change the time to travel the same 800 mm arc and see how much grip the tires would need.</p></div><div><div class="between"><label for="pace">Corner time</label><output id="seconds"></output></div><input id="pace" type="range" min="70" max="125" value="80" aria-label="Corner time in hundredths of a second"><div class="meter"><div id="fill"></div></div><div class="between"><b id="need"></b><span>Assumed limit 0.750</span></div><h3 id="verdict"></h3></div></div>
+<details><summary>How the estimate works</summary><p>The car accelerates for 20% of the run and brakes for the final 25%. Forma combines the larger of those two acceleration magnitudes with lateral acceleration at peak speed, then divides by standard gravity. The track is level. Tire behavior, braking and weight transfer need a more detailed model and physical testing.</p></details>
 </div></section>
-<section class="block barrel" id="barrel"><div class="wrap">
-<div class="sectionno"><span>04</span> Honey barrel &nbsp;/&nbsp; PRESENTATION</div>
-<div class="duo flip"><figure><video class="demo" id="honey" muted playsinline controls loop preload="none" poster="media/barrel.jpg" src="media/barrel.mp4" aria-label="A guided view reveals a sliding vent underneath a bear-themed can holder"></video></figure>
-<div><h2>Show the part<br>you can’t see.</h2><p>The can holder has a small slide underneath. A guided view goes below the base to show the vent, then pulls back as the can lifts free.</p><p>Use a cut when the next action is on the other side. Use a smooth move when the viewer needs to follow a part. The motion here illustrates the design. Sealing still needs a physical test.</p><button id="under" class="link">Inspect the underside ↗</button></div>
-</div></div></section>
-<section class="block tools" id="studio"><div class="wrap">
-<div class="sectionno"><span>05</span> In the editor &nbsp;/&nbsp; SOLAR STORM</div>
-<div class="splithead"><h2>Work on the part.<br>Keep the history.</h2><p>Start with a sketch. Keep the holes, edge finish and local texture as features of one body. Use separate bodies for parts that need to move or come apart.</p></div>
-<div class="choose" id="toolControls" role="group" aria-label="Select an editor recording">
-<button data-clip="sketch" aria-pressed="true">01 <b>Sketcher</b></button>
-<button data-clip="detail" aria-pressed="false">02 <b>3D relief</b></button>
-<button data-clip="plan" aria-pressed="false">03 <b>Parts list</b></button>
-<button data-clip="studio" aria-pressed="false">04 <b>Timeline</b></button>
-</div>
-<video class="demo" id="editor" muted playsinline controls loop preload="none" poster="media/sketch.jpg" src="media/sketch.mp4" aria-label="Four mounting holes in the source sketch"></video>
-<div class="sub"><p id="editorCaption" aria-live="polite">Open a sketch from the history. Select a circle to see its center, 1.60 mm radius and linked constraint in Properties.</p><a id="still" target="_blank" rel="noopener" href="media/sketch-full.png">Full-size screenshot ↗</a></div>
-</div></section><section id="sample" class="block sample"><div class="wrap">
-<div class="sectionno"><span>+</span> Downloadable project &nbsp;/&nbsp; SOLAR REDUCER</div>
-<div class="splithead"><h2>Two turns in.<br><em>One turn out.</em></h2><p>Open this small project to try it yourself. The amber gear has 20 teeth. The blue one has 40. A gear joint drives the blue wheel at half the speed in the opposite direction.</p></div>
-<div class="samplegrid">
-<figure>
-<video class="demo" muted loop playsinline controls preload="none" id="gears" src="media/reducer.mp4" poster="media/reducer.jpg" aria-label="Two gears in a guided eight-second motion study"></video>
-<figcaption><span>20T &nbsp; / &nbsp; 40T</span><span>45 MM BETWEEN AXES</span></figcaption>
-<div class="gauge">
-<div class="stats">
-<div>INPUT <b id="inAngle">0°</b></div>
-<div>OUTPUT <b id="outAngle">0°</b></div>
-<div>GAP <b id="gearDistance">0.1171 mm</b></div>
-</div>
-<label for="gearPose">Drag to inspect <span id="gearTime">0.00 s</span></label>
-<input id="gearPose" type="range" min="0" max="480" step="1" value="0" aria-label="Gear position, rotations from start and sampled separation">
-<div class="quick"><button id="oneTurn">One input turn</button><button id="minGap">Smallest gap</button></div>
-</div>
-</figure>
-<div class="getproject">
-<h3>Run the study.</h3>
-<ol>
-<li>Open the project in Alien Forma 0.9.0 for Windows.</li>
-<li>Choose <b>Animation</b> and select <b>01 · Two turns to one</b>.</li>
-<li>Pause at four seconds. The input has made one full turn and the output has turned 180° in the opposite direction.</li>
-</ol>
-<a class="downloadproject" href="media/Solar-Reducer.forma.json" download>Get the editable project <span aria-hidden="true">↓</span></a>
-<small>FORMA.JSON &nbsp; / &nbsp; 94 KiB &nbsp; / &nbsp; 3 BODIES</small>
-<a class="worksheet" href="media/Solar-Reducer.pdf" download>Get the A4 worksheet · PDF ↓</a>
-<a class="worksheet" href="https://github.com/congestedai/Forma/releases/download/v0.9.0/Solar-Reducer-kit.zip">Download the full kit · ZIP ↓</a>
-</div>
-</div>
-<div class="sub"><p>We checked all three body pairs at 481 positions, including the end pose. The smallest sampled gap between the gears was 0.104 mm. A sampled fit check does not establish continuous contact, load capacity or print tolerances.</p><a href="media/Solar-reduction.csv" download>Inspect the samples · CSV ↓</a></div>
-</div></section>
-<section class="block agent" id="agent"><div class="wrap">
-<div class="sectionno"><span>06</span> Connected tools &nbsp;/&nbsp; MCP</div>
-<div class="duo"><div>
-<h2>Give your agent<br>a useful question.</h2>
-<p>Open the project in Alien Forma. Use <strong>Copy connection</strong> in the MCP controls and follow the connection steps for your assistant. Ask it to confirm the active document before you start.</p>
-<p>Use a marker to point to a specific face. Ask what the agent measured, where it measured it and which changes it intends to make.</p>
-</div>
-<div class="brief">
-<label for="example">PROMPT LIBRARY</label>
-<select id="example">
-<option value="4">Solar Reducer · Check the ratio</option>
-<option value="0">Clicker · Parts to order</option>
-<option value="1">Engine · Pin alignment</option>
-<option value="2">Grip plate · Local texture</option>
-<option value="3">RC car · Wheel removal</option>
-</select>
-<blockquote id="quote" tabindex="0">Open the “01 · Two turns to one” study in the current Solar Reducer project. Without saving changes, compare the input and output rotations at 0, 2, 4, 6 and 8 seconds. Use cumulative angles relative to the start. Check the surface gap between the 20T and 40T gears at each pose against 0.05 mm. List any unverified pose separately. Return to the initial pose.</blockquote>
-<div class="copyrow"><button id="copy">Copy prompt</button><span role="status" id="copied"></span></div>
-</div></div><div class="pinStory">
-<div class="linehead"><h3>From a blue dot to a number.</h3><span class="mono">MODEL &nbsp; / &nbsp; MARK</span></div>
-<div class="choose" id="pinControls" role="group" aria-label="Review marker steps">
-<button data-point="1" aria-pressed="true">01 <b>Mark</b></button>
-<button data-point="2" aria-pressed="false">02 <b>Clarify</b></button>
-<button data-point="3" aria-pressed="false">03 <b>Measure</b></button>
-</div>
-<figure class="markerimg"><img id="pinShot" src="media/point1.png" width="1920" height="1080" loading="lazy" alt="Blue marker 1 on the face of the amber gear in the Model tab"></figure>
-<div class="sub"><p id="pinLabel" aria-live="polite">With an agent connected, choose Model, then Mark. Pick blue and click the small gear. The marker identifies the body and records a local point on its face.</p><a href="media/point1.png" id="fullPoint" target="_blank" rel="noopener">Full-size screenshot ↗</a></div>
-</div></div></section>
-<figure class="illustration">
-<img src="media/workbench.webp" alt="The three blue keys, honey barrel and orange RC car together on a sunlit workbench" width="1923" height="817" loading="lazy" decoding="async">
-<figcaption>THE WORKBENCH &nbsp; / &nbsp; CAMPAIGN ILLUSTRATION</figcaption>
-</figure>
-<section id="downloads" class="outro"><div class="wrap">
-<div class="version"><i></i> WINDOWS x64 &nbsp; / &nbsp; PARAMETRIC CAD</div>
-<h2>What will you<br>make <em>move?</em></h2>
-<div class="getpair">
-<a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af090_web_end"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#f25323" d="M1 1h14v14H1z"/><path fill="#82bb06" d="M17 1h14v14H17z"/><path fill="#04a5f0" d="M1 17h14v14H1z"/><path fill="#ffba08" d="M17 17h14v14H17z"/></svg><span><small>Get it from</small>Microsoft Store</span></a>
-<a href="https://github.com/congestedai/Forma/releases/download/v0.9.0/Forma-0.9.0-windows-x64-portable.exe"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M16 1v20M8 13l8 8 8-8M3 21v8h26v-8"/></svg><span><small>x64 · unsigned</small>Portable .exe</span></a>
-</div>
-<p>The portable download is v0.9.0. The Store may offer an earlier build. <a style="text-decoration:underline" href="https://github.com/congestedai/Forma/releases/tag/v0.9.0">Check the release notes and SHA-256 on GitHub.</a></p>
-<div class="footerline" style="margin-bottom:28px"><a href="INSTALACAO.html">Installation</a><a href="MCP.html">MCP setup</a><a href="TEMAS.html">Themes</a><a href="VERSOES.html">All releases</a><a href="SECURITY.html">Privacy &amp; security</a><a href="https://github.com/congestedai/Forma/blob/main/LICENSE.txt">License</a></div>
-<div class="footerline"><a class="brand" href="#start" aria-label="Alien Forma home"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40"><path fill="#ffb125" d="M0 0h32l8 8v32H9l-9-9Z"/><path fill="#1c0a00" d="M11 9h19v5H17v4h10l-4 5h-6v8h-6Z"/></svg><span><small>ALIEN</small>FORMA</span></a><a href="https://www.patreon.com/c/FormaCAD">Support the project ↗</a><a href="#start">Back to top ↑</a></div>
-</div></section></main>
-</body></html>
+<div class="wrap">
+<section id="contact"><div class="tag">04 &nbsp; / &nbsp; Contact and flex</div><div class="pair"><h2>Where does<br>it bend?</h2><p>As contact moves, the spring flexes and the mount takes load. Inspect the heat map on the curved members and in the base. Save the study with the project and revisit the same load case.</p></div>
+<div class="twins dark"><figure><img loading="lazy" src="turn/spring.webp" alt="Two curved members showing relative stress under contact"><figcaption>Curved members &nbsp; / &nbsp; 2 contacts</figcaption></figure><figure><img loading="lazy" src="turn/volume.webp" alt="Stress map through a socket base under seven contacts"><figcaption>Socket base &nbsp; / &nbsp; 7 contacts</figcaption></figure></div><p class="fine">Independent scales. Warmer areas indicate higher modeled stress within each view. These simplified studies guide prototyping. Validate real loads with physical tests.</p></section>
+<section id="nalu"><div class="pair"><div><div class="tag">05 &nbsp; / &nbsp; Organic assemblies</div><h2>A little lift.</h2><p>Inside a bamboo planter, a capybara marks the water level. Watch the wall fade to reveal the float and its guide. The sculpted SubD parts move together through a 19.8 mm stroke.</p><p class="fine">A guided motion preview. Buoyancy and real-world fit still need bench testing.</p></div><video src="turn/nalu.mp4" muted loop playsinline controls preload="none" poster="turn/nalu.jpg" aria-label="Capybara float rising inside a translucent planter"></video></div></section>
+<section id="mcp"><div class="tag">06 &nbsp; / &nbsp; MCP</div><div class="pair"><h2>Direct the replay.</h2><p>Choose <b>Copy connection</b> in Forma, connect a compatible assistant, then try this prompt. Your project stays editable.</p></div>
+<blockquote>“Read the active assembly. Show me how the rear wing was built. Pause on its sketch, then replay the part without the interface. Leave the design unchanged.”</blockquote>
+<p>For agents, start with <code>model_guide</code> using the <code>construction</code> topic, then <code>model_read</code> and <code>model_construction</code>.</p><a class="more" href="MCP.html">Connection guide ↗</a></section>
+<section id="downloads"><div class="tag">Alien Forma &nbsp; / &nbsp; 0.9.1</div><h2>Build your own.</h2><div class="dock"><div><b>Windows x64</b><span>Store delivery follows Microsoft certification.</span></div><a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af091_web_bottom"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#f25323" d="M1 1h14v14H1z"/><path fill="#82bb06" d="M17 1h14v14H17z"/><path fill="#04a5f0" d="M1 17h14v14H1z"/><path fill="#ffba08" d="M17 17h14v14H17z"/></svg><span><small>Get it from</small>Microsoft Store</span></a><a href="https://github.com/congestedai/Forma/releases/download/v0.9.1/Forma-0.9.1-windows-x64-portable.exe"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M16 1v20M8 13l8 8 8-8M3 21v8h26v-8"/></svg><span><small>x64 · unsigned</small>Portable .exe</span></a></div>
+<p>Free for personal, non-commercial use. Save your projects before switching editions. The portable executable is unsigned. Verify its SHA-256 against the release checksums.</p>
+<footer><a href="INSTALACAO.html">Install &amp; CLI</a><a href="https://github.com/congestedai/Forma/releases/tag/v0.9.1">Release notes</a><a href="VERSOES.html">All versions</a><a href="solar.html">Solar 0.9.0</a><a href="TEMAS.html">Themes</a><a href="SECURITY.html">Security</a><a href="https://www.patreon.com/c/FormaCAD">Patreon ↗</a></footer></section></div></main></body></html>

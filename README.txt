@@ -2,7 +2,7 @@ Alien Forma — parametric CAD with AI tools through MCP
 
 Alien Forma is parametric CAD by CongestedAI, with local modeling, painting and texturing tools, plus MCP integration for compatible AI assistants. “Forma” is the application's short name. Free for personal, non-commercial use; commercial use follows the terms — https://github.com/congestedai/Forma/blob/main/LICENSE.txt.
 
-Microsoft Store — https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af090_github_readme · Official website — https://congestedai.github.io/Forma/ · GitHub downloads — https://github.com/congestedai/Forma/releases · Install with a command — https://congestedai.github.io/Forma/INSTALACAO.html#macos-and-linux-command-line · Installation — https://congestedai.github.io/Forma/INSTALACAO.html · MCP — https://congestedai.github.io/Forma/MCP.html · Themes — https://congestedai.github.io/Forma/TEMAS.html
+Microsoft Store — https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af091_github_readme · Official website — https://congestedai.github.io/Forma/ · GitHub downloads — https://github.com/congestedai/Forma/releases · Install with a command — https://congestedai.github.io/Forma/INSTALACAO.html#macos-and-linux-command-line · Installation — https://congestedai.github.io/Forma/INSTALACAO.html · MCP — https://congestedai.github.io/Forma/MCP.html · Themes — https://congestedai.github.io/Forma/TEMAS.html
 
 This repository contains official downloads, release notes, documentation, issue reports and distribution validation scripts. The original application source code is private. This repository does not grant an open-source license for the application.
 
@@ -12,7 +12,7 @@ Animation is experimental. Edit studies and keyframes in Animation, or connect a
 
 | Distribution | Requirements |
 | --- | --- |
-| Microsoft Store — https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af090_github_readme_table | Windows 10/11 x64. Install and manage updates through the Store. |
+| Microsoft Store — https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af091_github_readme_table | Windows 10/11 x64. Install and manage updates through the Store. |
 | Windows x64 portable | Run the executable; Node.js is not required. Preserve the adjacent Forma-data folder when updating. |
 | Command-line package (.tgz) | Node.js 22.12 or newer; includes the compiled browser application and MCP bridge. |
 
@@ -34,7 +34,9 @@ Additional examples demonstrate foldable 3D boxes, rigid boxes with separate lid
 
 Kraft packaging: AI-finished presentation based on a real native Alien Forma capture. The original viewport image — https://github.com/congestedai/Forma/blob/main/docs/assets/packaging-kraft-viewport.png is also available. This is a digital design example, not a physically validated carton.
 
-The current stable GitHub release is Alien Forma 0.9.0. Watch the Solar launch film, explore grouped assemblies and try the editable Solar Reducer — https://congestedai.github.io/Forma/#sample. Download the portable, CLI and project kit — https://github.com/congestedai/Forma/releases/tag/v0.9.0.
+Alien Forma 0.9.1 is the current stable release. Watch the 97-step RC car build, compare a pair of cornering runs and inspect how a planter float moves — https://congestedai.github.io/Forma/. Download the portable and CLI — https://github.com/congestedai/Forma/releases/tag/v0.9.1.
+
+Previous release 0.9.0. Explore the Solar Reducer — https://congestedai.github.io/Forma/solar.html#sample.
 
 Previous release 0.8.2. Try the interactive Clicker Tríade MX, watch its assembly and read what changed — https://congestedai.github.io/Forma/updates/0.8.2.html. Read each release note for platform coverage and known limitations.
 

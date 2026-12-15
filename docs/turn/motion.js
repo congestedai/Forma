@@ -9,7 +9,13 @@ by('play').onclick=e=>{e.preventDefault();show(0)}
 document.querySelectorAll('[data-at]').forEach(b=>b.onclick=()=>show(+b.dataset.at))
 by('switch').onclick=()=>{let on=document.querySelector('.art').classList.toggle('drawing');by('switch').setAttribute('aria-pressed',on);by('switch').textContent=on?'↹  Show finish':'↹  Show linework'}
 if(!reduce&&'IntersectionObserver'in window){
- const observe=new IntersectionObserver(list=>list.forEach(v=>{const vid=v.target;if(v.intersectionRatio<0.35){vid.pause()}else if(!vid.dataset.seen){vid.dataset.seen='1';vid.play().catch(()=>{})}}),{threshold:[0,.35,.6]})
+ const observe=new IntersectionObserver(list=>list.forEach(v=>{const vid=v.target;if(v.intersectionRatio<0.35){
+   if(!vid.paused){vid.dataset.resume='1';vid.pause()}
+  }else if(!vid.dataset.seen||vid.dataset.resume){
+   vid.dataset.seen='1'
+   delete vid.dataset.resume
+   vid.play().catch(()=>{if(vid.paused&&!vid.currentTime)delete vid.dataset.seen})
+  }}),{threshold:[0,.35,.6]})
  document.querySelectorAll('video[muted]').forEach(v=>observe.observe(v))
 }
 const coord=r=>[35+(r[4]+42)*.45,248-r[5]*.45]

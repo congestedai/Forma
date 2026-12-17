@@ -58,6 +58,10 @@ The slicer profiles support up to 16 print colors. They use a generic PLA preset
 
 AI and MCP
 
+Already using 0.9.4? Download the updated build to get the MCP fix. In Forma, choose MCP → Copy connection and paste it into your current chat. Forma now configures its own connection without requesting a global reload of other MCP servers.
+
+If another tool is in use, wait before confirming a new plugin installation in Codex. Codex may apply pending changes to other tools during installation. Copy connection works without installing a plugin when the assistant has permission to use an interactive local terminal.
+
 In the intended window, choose MCP → Copy connection and paste the instructions into your current chat. If the client reports “Transport closed”, an assistant with permission to use an interactive local terminal can continue in the same chat through the official Forma connector. It checks the window and, after a confirmed model read, the document identity. Review the current state before retrying any interrupted edit.
 
 Alien Forma is developed with the help of AI tools. MCP allows compatible clients to inspect and modify projects through the application's available tools. The integration is not exclusive to a particular provider or model. Results depend on the client's capabilities and configuration. See MCP setup — https://congestedai.github.io/Forma/MCP.html.

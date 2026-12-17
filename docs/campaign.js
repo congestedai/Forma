@@ -16,7 +16,7 @@
     const url = new URL(link.href)
     if (url.origin === 'https://apps.microsoft.com' && url.pathname === '/detail/9MW9G4MGBXZL') {
       const id = url.searchParams.get('cid')
-      if (id?.startsWith('af091_web_')) { url.searchParams.set('cid', id.replace('af091_web_', 'af091_' + label + '_')); link.href=url.href; continue }
+      if (id?.startsWith('af092_web_')) { url.searchParams.set('cid', id.replace('af092_web_', 'af092_' + label + '_')); link.href=url.href; continue }
       if (!id?.startsWith('af090_web_')) continue
       url.searchParams.set('cid', id.replace('af090_web_', 'af090_' + label + '_'))
     } else if (url.href.startsWith(root.href) && (url.pathname.endsWith('.html') || url.pathname === root.pathname)) {

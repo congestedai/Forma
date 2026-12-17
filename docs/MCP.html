@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Use Alien Forma with an MCP client | Alien Forma</title>
   <link rel="stylesheet" href="site.css">
-<script defer src="campaign.js"></script>
+<script defer src="campaign.js?v=092"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -13,7 +13,7 @@
   <main class="doc" id="main">
 <h1 id="use-alien-forma-with-an-mcp-client">Use Alien Forma with an MCP client</h1>
 <h2 id="quick-connection">Quick connection</h2>
-<p>On Windows, open the MCP panel of the document you want to share. Choose Codex, Claude Code or Gemini CLI and click <strong>Copy connection</strong>. Forma prepares the local connection and copies the instructions. Paste them into the client. For another desktop client, choose Other client (stdio) and paste the copied configuration into that client.</p>
+<p><strong>Windows update 0.9.2.</strong> Connect once from the updated desktop to switch Codex to the native connector. If tools are missing, reload MCP or start a new chat. Keep antivirus protection enabled. No terminal script is needed.</p><p>On Windows, open the MCP panel of the document you want to share. Choose Codex, Claude Code or Gemini CLI and click <strong>Copy connection</strong>. Forma prepares the local connection and copies the instructions. Paste them into the client. For another desktop client, choose Other client (stdio) and paste the copied configuration into that client.</p>
 <p>Use the status under the button to finish setup. If the client still lacks the tools, reload MCP once where supported. The client should discover <code>execute</code>, then call <code>model_guide</code> with <code>topic=workflow</code> and <code>model_read</code>. Registration persists and refers to the selected Forma window. The stdio bridge requires a client that can start a local process. Gemini CLI respects its folder trust settings.</p>
 <h2 id="windows--microsoft-store">Windows — Microsoft Store</h2>
 <p>Store package <strong>0.7.3.0 or later</strong> includes the forma.exe execution alias and its own Node runtime. It needs neither npm nor an external Node.js installation. Older Store packages still require the separate CLI. After installing the update, open a new terminal and generate the client configuration:</p>
@@ -26,7 +26,7 @@
   &quot;mcpServers&quot;: {
     &quot;forma&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [&quot;--yes&quot;, &quot;--package=https://github.com/congestedai/Forma/releases/download/v0.9.1/congestedai-forma-0.9.1.tgz&quot;, &quot;forma&quot;, &quot;mcp&quot;, &quot;--port&quot;, &quot;4173&quot;]
+      &quot;args&quot;: [&quot;--yes&quot;, &quot;--package=https://github.com/congestedai/Forma/releases/download/v0.9.2/congestedai-forma-0.9.2.tgz&quot;, &quot;forma&quot;, &quot;mcp&quot;, &quot;--port&quot;, &quot;4173&quot;]
     }
   }
 }

@@ -1,113 +1,42 @@
 <!doctype html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alien Forma 0.9.4 — Take the turn</title>
-<meta name="description" content="Replay a build from the first sketch, trace a corner in 3D and test a spring under load. Explore parametric CAD with Alien Forma 0.9.4.">
-<meta property="og:title" content="Alien Forma 0.9.4 — Take the turn"><meta property="og:description" content="An RC car, 97 construction steps and one very tight corner. Try the motion study.">
-<meta property="og:image" content="https://congestedai.github.io/Forma/turn/cover.jpg"><meta property="og:type" content="website"><meta property="og:url" content="https://congestedai.github.io/Forma/">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b0e11">
-<link rel="icon" href="forma.svg"><link rel="stylesheet" href="turn/style.css?v=patreon1">
-<meta name="google-site-verification" content="eXgbt7R0pWmjMIJVy9_mA4pY1mtOLjQKsbIkHTUly4A">
-<meta name="msvalidate.01" content="6A070166E39FBDC0B72148524738E3A6">
-<link rel="canonical" href="https://congestedai.github.io/Forma/solar.html">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://congestedai.github.io/Forma/#publisher",
-      "name": "CongestedAI",
-      "url": "https://github.com/congestedai"
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://congestedai.github.io/Forma/#website",
-      "name": "Alien Forma",
-      "url": "https://congestedai.github.io/Forma/",
-      "inLanguage": "en",
-      "publisher": {
-        "@id": "https://congestedai.github.io/Forma/#publisher"
-      }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://congestedai.github.io/Forma/#application",
-      "name": "Alien Forma",
-      "applicationCategory": "DesignApplication",
-      "applicationSubCategory": "Parametric CAD",
-      "operatingSystem": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "softwareVersion": "0.9.4",
-      "description": "Local parametric CAD with modelling, drawings, painting and textures. Compatible AI assistants can use native tools through MCP. Windows app; macOS and Linux use the CLI with a supported browser. Free for personal use. A US$3 contribution covers 12 months of commercial use.",
-      "url": "https://congestedai.github.io/Forma/",
-      "downloadUrl": "https://github.com/congestedai/Forma/releases",
-      "installUrl": "https://apps.microsoft.com/detail/9MW9G4MGBXZL",
-      "image": "https://congestedai.github.io/Forma/turn/cover.jpg",
-      "screenshot": "https://congestedai.github.io/Forma/media/studio-full.png",
-      "license": "https://github.com/congestedai/Forma/blob/main/LICENSE.txt",
-      "publisher": {
-        "@id": "https://congestedai.github.io/Forma/#publisher"
-      },
-      "sameAs": [
-        "https://github.com/congestedai/Forma",
-        "https://apps.microsoft.com/detail/9MW9G4MGBXZL",
-        "https://www.patreon.com/c/FormaCAD"
-      ],
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "Free for personal use. Commercial use requires a separate contribution under the license terms.",
-        "url": "https://github.com/congestedai/Forma/blob/main/LICENSE.txt"
-      }
-    }
-  ]
-}
-</script>
-
-<script defer src="turn/motion.js?v=3a44dc7"></script><script defer src="campaign.js?v=094"></script></head>
-<body id="start"><a href="#main" class="skip">Skip to the release</a>
-<header><div class="wrap bar"><a class="brand" href="#start" aria-label="Alien Forma home"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40"><path fill="#ff793d" d="M0 0h32l8 8v32H9l-9-9Z"/><path fill="#1c0a00" d="M11 9h19v5H17v4h10l-4 5h-6v8h-6Z"/></svg><span><small>ALIEN</small>FORMA</span></a><nav><a href="#film">Film</a><a href="#build">Build</a><a href="#motion">Motion lab</a><a href="#contact">Contact</a><a href="MCP.html">MCP</a></nav><a class="get" href="#downloads">Get Forma ↘</a></div></header>
-<main id="main">
-<section class="hero"><div class="wrap lead">
-<div class="art"><div class="ruler"></div><span class="fig">FIG. 01 &nbsp; / &nbsp; RC–09</span>
-<img fetchpriority="high" src="turn/assembled.webp" alt="An orange single-seat RC race car with exposed wheels and a tall rear wing">
-<img id="draft" src="turn/lines.webp" alt=""><button id="switch" aria-pressed="false">↹ &nbsp; Show linework</button></div>
-<div class="copy"><div class="tag">Alien Forma &nbsp; / &nbsp; 0.9.4</div><h1>Take the<br><em>turn.</em></h1>
-<p>Build an RC car from a sketch. Give it 0.80 seconds to clear a corner. What would you change if it slid?</p>
-<div class="actions"><a id="play" href="#film">▶ &nbsp; Watch the film &nbsp; <small>0:52</small></a><a href="#motion">Try the study ↓</a></div>
-</div></div>
-<div class="wrap dock"><div><b>Parametric CAD</b><span>Free for personal use</span><span>Contribute US$3 for a one-year commercial license.</span></div><a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af094_web_top"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#f25323" d="M1 1h14v14H1z"/><path fill="#82bb06" d="M17 1h14v14H17z"/><path fill="#04a5f0" d="M1 17h14v14H1z"/><path fill="#ffba08" d="M17 17h14v14H17z"/></svg><span><small>Get it from</small>Microsoft Store</span></a><a href="https://github.com/congestedai/Forma/releases/tag/v0.9.4"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg><span><small>0.9.4 release</small>View on GitHub</span></a><a class="patreon" href="https://www.patreon.com/c/FormaCAD"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"/></svg><span><small>Support us on</small>Patreon</span></a></div></section>
-<div class="wrap">
-<section id="film"><div class="tag">01 &nbsp; / &nbsp; Launch film</div><div class="pair"><h2>Will it hold?</h2><p>Watch the assembly take shape, then follow the car into a 90° turn. One change to the timing makes the difference.</p></div>
-<video controls playsinline preload="none" poster="turn/cover.jpg" src="turn/turn.mp4"><track default kind="captions" srclang="en" label="English" src="turn/turn.vtt"></video>
-<div class="chapters"><button data-at="0">00:00 &nbsp; The turn</button><button data-at="6">00:06 &nbsp; Construction</button><button data-at="16">00:16 &nbsp; Paint</button><button data-at="20">00:20 &nbsp; Bend</button><button data-at="28">00:28 &nbsp; Charts</button><button data-at="36">00:36 &nbsp; Comparison</button></div></section>
-<section id="build"><div class="tag">02 &nbsp; / &nbsp; Construction replay</div><div class="pair"><h2>Back to the<br>first sketch.</h2><p>Forma reads the operations already in the project. Choose the bodies, set the pace, and cut to the Sketcher when a profile matters. Export a clean time-lapse or keep the editor in frame.</p></div>
-<div class="replay"><video src="turn/build.mp4" muted loop playsinline controls preload="none" poster="turn/build.jpg" aria-label="Time-lapse of the orange car built from its history"></video><aside><div><strong>97</strong>construction steps</div><div><strong>81</strong>CAD bodies</div><div><strong>25,674</strong>triangles in the sampled mesh</div></aside></div>
-<div class="twins"><article><video muted playsinline loop controls preload="none" src="turn/paint.mp4" aria-label="Changing the paint on the car shell"></video><h3>Paint the shell</h3><p>Keep the wheel assemblies in view while you try three finishes on the monocoque.</p></article>
-<article><video muted playsinline loop controls preload="none" src="turn/bend.mp4" aria-label="Bending the wing through 65 degrees"></video><h3>Fold the wing</h3><p>Preview a 65° bend across a 13 mm zone. Return to the flat part to edit its profile.</p></article></div></section></div>
-<section id="motion"><div class="wrap"><div class="tag">03 &nbsp; / &nbsp; Motion lab</div><div class="pair"><h2>Follow one point.</h2><p>Slide through a four-second run. Travel follows the curve. Displacement measures the straight line back to the start. Both come from the same point on the car.</p></div>
-<div class="plot"><div class="track"><svg viewBox="0 0 320 283" aria-label="Top view of the arc and straight-line displacement" role="img"><path d="M35 18V248H286" stroke="#bbbdb6" fill="none" stroke-dasharray="2 6"/><path id="road" stroke="#dadad3" stroke-width="44" stroke-linecap="round" fill="none"/><path id="lane" stroke="#7b7d78" stroke-dasharray="5 5" fill="none"/><path id="covered" stroke="#00816b" stroke-width="3" fill="none"/><line id="chord" x1="35" y1="248" stroke="#3f65c7" stroke-width="2" stroke-dasharray="4 3"/><circle cx="35" cy="248" r="4"/><g id="car"><path d="M-10-5H8L15-2V2L8 5H-10Z" fill="#f65a17" stroke="#542000"/><path d="M-13-9V9M-9-8h6m-6 16h6M6-8h5M6 8h5M14-7V7" stroke="#161a1c" stroke-width="4"/><ellipse rx="4" ry="2"/></g></svg></div>
-<div class="data"><div class="readouts"><span>Travel<b id="mm"></b></span><span>Displacement<b id="ch"></b></span><span>Speed<b id="speed"></b></span></div>
-<svg viewBox="0 0 640 235" role="img" aria-label="Travel and displacement in millimeters, speed in millimeters per second"><path d="M4 8H636M4 65H636M4 122H636M4 179H636" stroke="#cecec6"/><g id="curves" fill="none" stroke-width="3"/><path id="cursor" d="M0 0V186" stroke="black"/><g font-size="18" font-family="monospace"><text x="3" y="215">0 s</text><text x="301" y="215">2 s</text><text x="600" y="215">4 s</text></g></svg>
-<div class="controls"><button id="run">Play</button><input id="time" aria-label="Position in study" type="range" min="0" max="120" value="72"><output id="clock"></output></div>
-</div></div><div class="under">121 displayed samples · Distance scale 0–800 mm · Speed scale 0–300 mm/s <a href="turn/motion.csv" download>Download CSV ↓</a></div>
-<div class="pair calc"><div><h3>Can you save the turn?</h3><p>Now try a faster run from rest. Change the time to travel the same 800 mm arc and see how much grip the tires would need.</p></div><div><div class="between"><label for="pace">Corner time</label><output id="seconds"></output></div><input id="pace" type="range" min="70" max="125" value="80" aria-label="Corner time in hundredths of a second"><div class="meter"><div id="fill"></div></div><div class="between"><b id="need"></b><span>Assumed limit 0.750</span></div><h3 id="verdict"></h3></div></div>
-<details><summary>How the estimate works</summary><p>The car accelerates for 20% of the run and brakes for the final 25%. Forma combines the larger of those two acceleration magnitudes with lateral acceleration at peak speed, then divides by standard gravity. The track is level. Tire behavior, braking and weight transfer need a more detailed model and physical testing.</p></details>
-</div></section>
-<div class="wrap">
-<section id="contact"><div class="tag">04 &nbsp; / &nbsp; Contact and flex</div><div class="pair"><h2>Where does<br>it bend?</h2><p>As contact moves, the spring flexes and the mount takes load. Inspect the heat map on the curved members and in the base. Save the study with the project and revisit the same load case.</p></div>
-<div class="twins dark"><figure><img loading="lazy" src="turn/spring.webp" alt="Two curved members showing relative stress under contact"><figcaption>Curved members &nbsp; / &nbsp; 2 contacts</figcaption></figure><figure><img loading="lazy" src="turn/volume.webp" alt="Stress map through a socket base under seven contacts"><figcaption>Socket base &nbsp; / &nbsp; 7 contacts</figcaption></figure></div><p class="fine">Independent scales. Warmer areas indicate higher modeled stress within each view. These simplified studies guide prototyping. Validate real loads with physical tests.</p></section>
-<section id="nalu"><div class="pair"><div><div class="tag">05 &nbsp; / &nbsp; Organic assemblies</div><h2>A little lift.</h2><p>Inside a bamboo planter, a capybara marks the water level. Watch the wall fade to reveal the float and its guide. The sculpted SubD parts move together through a 19.8 mm stroke.</p><p class="fine">A guided motion preview. Buoyancy and real-world fit still need bench testing.</p></div><video src="turn/nalu.mp4" muted loop playsinline controls preload="none" poster="turn/nalu.jpg" aria-label="Capybara float rising inside a translucent planter"></video></div></section>
-<section id="mcp"><div class="tag">06 &nbsp; / &nbsp; MCP</div><div class="pair"><h2>Direct the replay.</h2><p>Choose <b>Copy connection</b> in Forma, connect a compatible assistant, then try this prompt. Your project stays editable.</p></div>
-<blockquote>“Read the active assembly. Show me how the rear wing was built. Pause on its sketch, then replay the part without the interface. Leave the design unchanged.”</blockquote>
-<p>For agents, start with <code>model_guide</code> using the <code>construction</code> topic, then <code>model_read</code> and <code>model_construction</code>.</p><a class="more" href="MCP.html">Connection guide ↗</a></section>
-<section id="downloads"><div class="tag">Alien Forma &nbsp; / &nbsp; 0.9.4</div><h2>Build your own.</h2><p>Printing in color? <a href="INSTALACAO.html#multicolor">Set up filament assignments in 3MF.</a></p><p>Updated 0.9.4 for Codex. <a href="MCP.html#codex-update">See how to connect without a global reload.</a></p><div class="dock"><div><b>Windows x64</b><span>Store delivery follows Microsoft certification.</span></div><a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af094_web_bottom"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#f25323" d="M1 1h14v14H1z"/><path fill="#82bb06" d="M17 1h14v14H17z"/><path fill="#04a5f0" d="M1 17h14v14H1z"/><path fill="#ffba08" d="M17 17h14v14H17z"/></svg><span><small>Get it from</small>Microsoft Store</span></a><a href="https://github.com/congestedai/Forma/releases/tag/v0.9.4"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg><span><small>0.9.4 release</small>View on GitHub</span></a><a class="patreon" href="https://www.patreon.com/c/FormaCAD"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M22.957 7.21c-.004-3.064-2.391-5.576-5.191-6.482-3.478-1.125-8.064-.962-11.384.604C2.357 3.231 1.093 7.391 1.046 11.54c-.039 3.411.302 12.396 5.369 12.46 3.765.047 4.326-4.804 6.068-7.141 1.24-1.662 2.836-2.132 4.801-2.618 3.376-.836 5.678-3.501 5.673-7.031Z"/></svg><span><small>Support us on</small>Patreon</span></a></div>
-<p>Free for personal use. We suggest US$3 for a one-year commercial license. The <a href="https://github.com/congestedai/Forma/blob/main/LICENSE.txt">license terms</a> allow contributions from US$1. Patreon memberships may renew monthly.</p>
-<p>Save your projects before switching editions. The portable executable is unsigned. Verify its SHA-256 against the release checksums.</p>
-<footer><a href="INSTALACAO.html">Install &amp; CLI</a><a href="https://github.com/congestedai/Forma/releases/tag/v0.9.4">Release notes</a><a href="VERSOES.html">All versions</a><a href="solar.html">Solar 0.9.0</a><a href="TEMAS.html">Themes</a><a href="SECURITY.html">Security</a><a href="https://www.patreon.com/c/FormaCAD">Patreon ↗</a></footer></section></div></main></body></html>
+<title>Alien Forma 0.9.5 — Seven parts. 150 mm.</title>
+<meta name="description" content="Watch a 150 mm caliper assemble in 38 seconds. Move the jaws, inspect the fit and try Alien Forma 0.9.5 parametric CAD with MCP and color 3MF export.">
+<link rel="canonical" href="https://congestedai.github.io/Forma/"><link rel="icon" href="assets/icon.svg">
+<meta property="og:image" content="https://congestedai.github.io/Forma/150/Detail.jpg">
+<meta property="og:title" content="Alien Forma 0.9.5 — Seven parts. 150 mm.">
+<meta property="og:description" content="Build a sliding caliper. Follow the depth rod. Check the fit.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Alien Forma","softwareVersion":"0.9.5","applicationCategory":"DesignApplication","operatingSystem":"Windows, macOS, Linux","url":"https://congestedai.github.io/Forma/","license":"https://github.com/congestedai/Forma/blob/main/LICENSE.txt","downloadUrl":"https://apps.microsoft.com/detail/9MW9G4MGBXZL"}</script>
+<script defer src="campaign.js?v=095"></script>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;font:17px/1.54 "Segoe UI",system-ui,sans-serif;color:#131a22;background:white}a{color:inherit;text-underline-offset:5px}nav,footer,.row,.hero,.wrap{width:min(90%,1230px);margin:auto}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}nav{min-height:78px;font-size:15px}nav a{text-decoration:none}nav a:hover,footer a:hover{color:#159583}.brand{font-weight:720;letter-spacing:-.045em;font-size:22px;margin-right:auto;display:flex;align-items:center;gap:10px}.brand img{width:32px}.button{padding:12px 23px;border-radius:100px;text-decoration:none;display:inline-block;font-weight:600;font-size:16px;background:#0c766c;color:white}nav .button{padding:8px 20px}nav .button:hover,.button:hover{background:#08564e;color:white}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-weight:350;line-height:1.01;letter-spacing:-.062em;text-wrap:balance}h1{font-size:clamp(62px,7.6vw,116px)}h2{font-size:clamp(43px,5.3vw,82px)}h3{font-size:26px;letter-spacing:-.04em;font-weight:600}p{color:#495361;max-width:58ch;text-wrap:pretty}small,.k{font-size:12px;letter-spacing:.18em;font-weight:650;color:#087367;text-transform:uppercase}.k{margin-bottom:23px}.dark{color:#fff;background:#0a111a}.dark p{color:#c9d5e2}.dark .k{color:#90ebd8}.hero{display:grid;grid-template-columns:42% 58%;align-items:center;min-height:560px;height:min(73vh,800px)}.hero p{font-size:clamp(18px,1.6vw,24px);max-width:30ch;margin:24px 0 32px}.hero .button{background:#b0f6e1;color:#0c2827}.hero .button:hover{background:white}.hero>div{z-index:1}.stage{position:relative;isolation:isolate;overflow:hidden;background:#0c131b}.hero img{position:absolute;width:68%;height:100%;object-fit:cover;right:0;top:0;mask-image:linear-gradient(90deg,transparent,#000 26%)}.cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.muted{font-size:15px}.strip{background:#f4f6f9}.strip .row{padding:32px 0}.stat{display:flex;align-items:baseline;gap:12px;font-weight:450;color:#44505c}.stat b{font-size:clamp(30px,3.5vw,58px);line-height:1;font-weight:350;color:#111b21;letter-spacing:-.06em}
+section.wrap,.pad{padding:clamp(68px,8vw,120px) 0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}.pair p{font-size:clamp(17px,1.35vw,22px)}.pair img,video{display:block;width:100%}video{aspect-ratio:16/9;background:#09111b;margin-top:46px;border-radius:14px}.lab{overflow:hidden;background:#f4f6f9}.lab img{display:block;width:100%;margin:-4% auto -7%;pointer-events:none}.range{position:relative;display:flex;align-items:center;gap:24px;max-width:920px;margin:auto}input{width:100%;accent-color:#008274;min-height:42px;cursor:ew-resize}output{font-size:clamp(34px,5vw,76px);letter-spacing:-.055em;font-weight:400;font-variant-numeric:tabular-nums;color:#087367}.lab p{margin:20px auto 0;text-align:center}.lab span{white-space:nowrap}.lab .row{width:100%}.copy p{margin:20px 0}.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin-top:56px}.trio p{margin-top:10px}.trio article{border-top:1px solid #d1d5da;padding:20px 0}.last{text-align:center}.last img{max-width:100%;margin:28px auto;display:block}.last p,.last .cta{justify-content:center;margin:22px auto}.last .cta img{margin:0}footer{border-top:1px solid #cdd4da;padding:32px 0 56px;font-size:15px}
+@media(max-width:850px){.hero{display:block;height:auto;padding:45px 0 0}.hero img{position:relative;display:block;width:112%;margin:36px -6% 0;height:auto;mask-image:linear-gradient(transparent,#000 15%)}.hero p{margin:15px 0 24px}.pair,.trio{grid-template-columns:1fr;gap:25px}.trio{gap:0;margin-top:32px}nav{gap:13px;min-height:64px}nav .extra{display:none}.brand{font-size:19px}.strip .row{display:grid;grid-template-columns:1fr 1fr}.stat{display:block;font-size:14px}.stat b{display:block;margin-bottom:6px}.range{gap:10px;font-size:13px}.lab img{margin:5px 0}.last .cta{flex-direction:column}.dark .pair img{order:2}video{margin-top:24px}.k{font-size:11px}}@media(max-width:450px){nav a:not(.button,.brand){display:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><a class="brand" href="./"><img src="assets/icon.svg" alt="">Alien Forma</a><a href="#film">Film</a><a href="#travel">Try it</a><a class="extra" href="MCP.html">MCP</a><a class="button" href="#downloads">Get Forma</a></nav>
+<main><div class="stage dark"><div class="hero"><div><div class="k">Alien Forma &nbsp; / &nbsp; 0.9.5</div><h1>Seven parts.<br>150 mm.</h1><p>A close look at a sliding caliper designed in Alien Forma, from the first line to the final fit.</p><div class="cta"><a class="button" href="#film">▶ &nbsp; Watch the film</a><a href="#travel">Move the jaws ↓</a></div></div><img src="150/Detail.jpg" alt="Close-up of the white vernier markings, teal beam and gold adjusters" fetchpriority="high"></div></div>
+<div class="strip"><div class="row"><div class="stat"><b>7</b> parts</div><div class="stat"><b>310</b> history entries</div><div class="stat"><b>1</b> sliding joint</div><div class="stat"><b>150</b> mm travel</div></div></div>
+<section id="film" class="wrap"><div class="k">Launch film &nbsp; / &nbsp; 38 seconds</div><div class="pair"><h2>Follow the assembly.</h2><p>Watch the carriage slide onto the beam. Two adjusters settle into position. The depth rod and the end stop complete the mechanism. Then a virtual ring puts the jaws to work.</p></div>
+<video controls playsinline preload="none" poster="150/Caliper.jpg" aria-label="Time-lapse of the seven-part caliper assembly, digital fit tests and three finishes" src="150/film.mp4"></video></section>
+<section id="travel" class="lab pad"><div class="wrap"><div class="k">Interactive &nbsp; / &nbsp; Nominal travel</div><div class="row"><h2>Move the jaws.</h2><output for="slider" id="reading">60 mm</output></div>
+<img src="150/start.webp" id="caliper" width="1440" height="810" alt="Caliper viewed from above. The moving jaw and depth rod travel together.">
+<div class="range"><span>0 mm</span><input type="range" min="0" max="150" step="3" value="60" id="slider" aria-label="Jaw opening in millimeters" disabled><span>150 mm</span></div><p id="slideInfo">Slide to change the opening. Watch the gold depth rod extend by the same amount.</p><p class="muted"><a href="150/travel.csv" download>Download all 151 calculated positions (CSV)</a></p></div></section>
+<section class="dark pad"><div class="wrap pair"><img src="150/Fit.jpg" alt="The jaws close against a 40 mm virtual ring" loading="lazy"><div class="copy"><div class="k">Geometry test &nbsp; / &nbsp; V3.21</div><h2>Check the fit.</h2><p>The outer jaws meet at zero and touch opposite sides of a 40 mm ring. On the uncompensated vernier, 50 intervals span 49 mm. That leaves a difference of 0.02 mm per interval compared with the main scale.</p><p class="muted">These are design dimensions. Check the zero and calibrate a printed tool against physical references before relying on it.</p></div></div></section>
+<section id="mcp" class="wrap"><div class="k">New in 0.9.5</div><h2>What would you change?</h2><div class="trio"><article><h3>Find the original cut.</h3><p>Ask an MCP assistant to find a feature in the history, inspect its dependencies and compare multiple views. Edit the step that made the cut.</p><p><a href="MCP.html">Connect an assistant ↗</a></p></article><article><h3>Review the assembly.</h3><p>Switch between fabrication and a saved assembly. Inspect alignment and clearance along a path. Turn off overhang highlights in the 3D view.</p></article><article><h3>Keep the color.</h3><p>Compare painted and bare surfaces. Export color in 3MF and choose materials in the slicer. Try separate color volumes when a slicer ignores painted faces.</p><p><a href="INSTALACAO.html#multicolor">Explore color export ↗</a></p></article></div></section>
+<section class="strip last pad" id="downloads"><div class="wrap"><div class="k">Lagoon &nbsp; / &nbsp; Lunar Silver &nbsp; / &nbsp; Vermilion</div><h2>Three finishes. One design.</h2><img src="150/Finishes.jpg" alt="The same caliper in teal, silver and vermilion" width="940" loading="lazy"><h3>Get Alien Forma</h3><p>Free for personal, non-commercial use. The Windows installer delivers the latest approved version. The 0.9.5 update follows Microsoft certification.</p>
+<div class="cta"><a href="https://get.microsoft.com/installer/download/9MW9G4MGBXZL?referrer=appbadge&amp;cid=af095_web_top" target="_self"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get Alien Forma from Microsoft Store" width="200"></a><a href="INSTALACAO.html#macos-and-linux-command-line">macOS &amp; Linux CLI ↗</a></div>
+<p class="muted"><a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af095_web_listing">Open Store listing</a> · <a href="https://github.com/congestedai/Forma/releases/tag/v0.9.5">Release notes</a> · <a href="https://github.com/congestedai/Forma/blob/main/LICENSE.txt">Commercial license</a></p><p class="muted">Caliper files are separate. The film is a rendered visualization of the design.</p></div></section></main>
+<footer><a href="INSTALACAO.html">Installation</a><a href="MCP.html">MCP</a><a href="VERSOES.html">Versions</a><a href="TEMAS.html">Themes</a><a href="SECURITY.html">Security</a><a href="turn.html#motion">RC car lab</a><a href="https://www.patreon.com/c/FormaCAD">Patreon ↗</a></footer>
+<script>
+if(['#motion','#nalu','#build','#contact'].includes(location.hash))location.replace('turn.html'+location.search+location.hash)
+const slider=document.getElementById('slider'),caliper=document.getElementById('caliper'),reading=document.getElementById('reading')
+async function loadTravel(){try{
+ const response=await fetch('150/poses.json'),frames=await response.json()
+ if(frames.length!==51)throw Error()
+ slider.addEventListener('input',()=>{caliper.src='data:image/webp;base64,'+frames[Number(slider.value)/3];reading.textContent=slider.value+' mm'})
+ slider.disabled=false
+}catch{document.getElementById('slideInfo').textContent='The interactive preview could not load. Download the travel table below.'}}
+loadTravel()
+</script></body></html>

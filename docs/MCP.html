@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Use Alien Forma with an MCP client | Alien Forma</title>
   <link rel="stylesheet" href="site.css">
-<script defer src="campaign.js?v=094"></script>
+<script defer src="campaign.js?v=095"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -13,26 +13,24 @@
   <main class="doc" id="main">
 <h1 id="use-alien-forma-with-an-mcp-client">Use Alien Forma with an MCP client</h1>
 <h2 id="quick-connection">Quick connection</h2>
-<p><strong>Alien Forma 0.9.4.</strong> In the intended window, choose MCP → Copy connection and paste the instructions into your current chat. Keep that window open. The assistant should call <code>model_guide</code> with <code>topic=workflow</code> and then <code>model_read</code>. A successful read confirms the connection.</p>
+<p><strong>Alien Forma 0.9.5.</strong> In the intended window, choose MCP → Copy connection and paste the instructions into your current chat. Keep that window open. The assistant should call <code>model_guide</code> with <code>topic=workflow</code> and then <code>model_read</code>. A successful read confirms the connection.</p>
 <p>For native tools, open <strong>MCP → Advanced</strong>, select the client and follow its plugin or extension prompts. If your client supports only stdio, copy the configuration for that client. Respect folder trust and local access permissions.</p>
 <p>On Windows, reopening the linked profile updates the local connector for an existing Forma plugin. To change profiles or recover a missing link, copy the connection again from the intended window. Each numbered window has its own connection.</p>
 <p>If the client reports “Transport closed”, an assistant with permission to use an interactive local terminal can continue in the same chat through the official Forma connector. It checks the window and, after a confirmed model read, the document identity. Review the current state before retrying any interrupted edit. If the window is busy, leave the other agent connected. If the project changed or access is disabled, stop and check the intended project and permissions. A global MCP reload can affect other chats.</p>
 <p>If the assistant did not receive recovery instructions before the interruption, copy the connection again from the open window. For Codex, check <strong>Settings → MCP servers</strong> for <code>forma</code> or <code>forma_window_N</code>. Keep antivirus protection enabled.</p>
-<h2 id="codex-update">Codex connection update in 0.9.4</h2>
-<p>Already using 0.9.4? Download the updated build to get the MCP fix. In Forma, choose MCP → Copy connection and paste it into your current chat. Forma now configures its own connection without requesting a global reload of other MCP servers.</p>
-<p>If another tool is in use, wait before confirming a new plugin installation in Codex. Codex may apply pending changes to other tools during installation. Copy connection works without installing a plugin when the assistant has permission to use an interactive local terminal.</p>
+<h2 id="codex-update">Copy and inspect the model</h2><p>In the target window, open MCP and choose Copy connection. Wait for confirmation, then paste into your current chat. If clipboard access fails, choose Select text and copy manually. Opening the panel alone only checks status.</p><p>Request <code>model_guide</code> with <code>{"topic":"menu"}</code> to find tools. Request <code>model_read</code> with <code>{"overview":true,"views":true}</code> to inspect bodies, features and multiple views. Check dependencies and the latest document identifiers before changing a feature.</p>
 <h2 id="windows--microsoft-store">Windows — Microsoft Store</h2>
 <p>Store package <strong>0.7.3.0 or later</strong> includes the forma.exe execution alias and its own Node runtime. It needs neither npm nor an external Node.js installation. Older Store packages still require the separate CLI. After installing the update, open a new terminal and generate the client configuration:</p>
 <pre><code class="language-powershell">forma mcp --print-config claude --port 4173
 </code></pre>
-<p>Replace 4173 with the port shown in Forma. Store version 0.9.4 uses the packaged console connector for the <code>forma.exe</code> alias. If the alias is unavailable, use <strong>MCP → Copy connection</strong> in the app. Store availability depends on certification and your device.</p>
-<h2 id="portable-macos-and-linux">Portable, macOS and Linux</h2>
+<p>Replace 4173 with the port shown in Forma. Store version 0.9.5 uses the packaged console connector for the <code>forma.exe</code> alias. If the alias is unavailable, use <strong>MCP → Copy connection</strong> in the app. Store availability depends on certification and your device.</p>
+<h2 id="portable-macos-and-linux">macOS and Linux CLI</h2>
 <p>For the separate CLI on macOS and Linux, see <a href="INSTALACAO.html">Installation</a>. Use the version matching your desktop build. The CLI needs Node.js 22.12 or newer and can run without a global install:</p>
 <pre><code class="language-json">{
   &quot;mcpServers&quot;: {
     &quot;forma&quot;: {
       &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [&quot;--yes&quot;, &quot;--package=https://github.com/congestedai/Forma/releases/download/v0.9.4/congestedai-forma-0.9.4.tgz&quot;, &quot;forma&quot;, &quot;mcp&quot;, &quot;--port&quot;, &quot;4173&quot;]
+      &quot;args&quot;: [&quot;--yes&quot;, &quot;--package=https://github.com/congestedai/Forma/releases/download/v0.9.5/congestedai-forma-0.9.5.tgz&quot;, &quot;forma&quot;, &quot;mcp&quot;, &quot;--port&quot;, &quot;4173&quot;]
     }
   }
 }
@@ -49,7 +47,7 @@
 <p>The bridge supports capability discovery, status, execution and cancellation. Start with discovery and current status, then use returned identifiers and revisions when changing a document. Captures and inspections help verify the result. These tools do not guarantee that an AI will correctly model the intended object.</p>
 <p>The protocol is not exclusive to any provider or model. Connection support and response handling depend on the MCP client. Your AI client may send project data to its provider according to your settings; review those settings before granting project access.</p>
 <h2 id="multicolor">Export a multicolor 3MF</h2>
-<p>For the export command, use format="3mf" and slicer="anycubic", "bambu_orca" or "universal" (default). <a href="INSTALACAO.html#multicolor">Check the printer settings before slicing.</a></p>
+<p>Request <code>export</code> with <code>format="3mf"</code>. Leave out <code>slicer</code>. In 0.9.5 legacy slicer values also produce standard 3MF. For separate color volumes choose a suitable <code>paint_depth_mm</code> below the wall thickness. <a href="INSTALACAO.html#multicolor">Check the slicer import.</a></p>
 <h2 id="automation-language">Automation language</h2>
 <p>Starting with 0.6.2, the disposable browser used by the MCP bridge has a fixed Portuguese automation language so its existing public-control selectors remain consistent on all host languages. This does not change the language or saved preferences in your normal application profile. Captures from the isolated MCP session therefore show its automation language.</p>
 <h2 id="070-workflow-improvements">0.7.0 workflow improvements</h2>

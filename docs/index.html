@@ -6,7 +6,7 @@
 <link rel="canonical" href="https://congestedai.github.io/Forma/"><link rel="icon" href="assets/icon.svg">
 <meta property="og:image" content="https://congestedai.github.io/Forma/150/Detail.jpg?v=r6">
 <meta property="og:title" content="Alien Forma 0.9.5 — Seven parts. 150 mm.">
-<meta property="og:description" content="Build a sliding caliper. Follow the depth rod. Check the fit.">
+<meta property="og:description" content="See the 150 mm caliper in motion. Paid Patreon members can download the V3.22 3MF files in three finishes.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Alien Forma","softwareVersion":"0.9.5","applicationCategory":"DesignApplication","operatingSystem":"Windows, macOS, Linux","url":"https://congestedai.github.io/Forma/","license":"https://github.com/congestedai/Forma/blob/main/LICENSE.txt","downloadUrl":"https://apps.microsoft.com/detail/9MW9G4MGBXZL"}</script>
 <script defer src="campaign.js?v=095"></script>
 <style>
@@ -45,6 +45,8 @@ nav .button{font-size:14px;padding:0 17px;min-height:40px}
 .k{display:flex;align-items:center;gap:13px;margin-bottom:20px}
 .k:before{content:"";width:28px;height:2px;background:currentColor}
 .intro p{font-size:clamp(17px,1.38vw,21px);line-height:1.48;letter-spacing:-.012em;margin:23px 0 31px;max-width:min(38ch,90%)}
+.intro p a{color:var(--lagoon);font-weight:600}
+.intro p a:hover{color:var(--ink)}
 .actions{gap:25px;flex-wrap:wrap}
 .actions .button{background:var(--lagoon);gap:10px}
 .actions .button:hover{background:#054f4a}
@@ -96,11 +98,11 @@ input{accent-color:var(--lagoon);min-width:30px;flex:1;min-height:44px;cursor:ew
 .trio a,.last a{color:var(--lagoon);font-weight:550}
 .last{background:var(--paper)}
 .last .wrap{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
-.last img{display:block;width:100%;border-radius:12px}
+.last .wrap>img{display:block;width:100%;border-radius:12px}
 .last p{margin:20px 0 0}
 .last .k{letter-spacing:.07em}
 .last .k:before{display:none}
-.last .button{display:inline-flex;margin-top:22px;color:white;font-weight:600}
+.last .button{display:inline-flex;font-size:clamp(14px,2vw,16px);gap:9px;padding-inline:16px;margin-top:22px;color:white;font-weight:600}
 .last a:not(.button){display:inline-block;margin-right:16px;font-size:15px;line-height:2}
 footer{padding:32px 0 48px;gap:20px;flex-wrap:wrap;color:var(--muted)}
 
@@ -155,7 +157,7 @@ footer{padding:32px 0 48px;gap:20px;flex-wrap:wrap;color:var(--muted)}
  .trio .number{margin-bottom:10px}
  .pad,section.wrap{padding-block:52px}
  video{margin-top:24px;border-radius:6px}
- .last .wrap{grid-template-columns:1fr;gap:26px}.last img{margin:0 auto}
+ .last .wrap{grid-template-columns:1fr;gap:26px}.last .wrap>img{margin:0 auto}
  .last a:not(.button){padding:5px 0}
  footer{justify-content:center}
 }
@@ -192,7 +194,7 @@ footer{padding:32px 0 48px;gap:20px;flex-wrap:wrap;color:var(--muted)}
 <div class="intro">
 <div class="k">Parametric CAD &nbsp; / &nbsp; v0.9.5</div>
 <h1 id="title">Design parts. <br><em>Test the fit.</em></h1>
-<p>See how seven parts come together in a 150&nbsp;mm caliper designed in Alien Forma.</p>
+<p>Explore a seven-part, 150&nbsp;mm caliper designed in Alien Forma. Paid Patreon members can <a href="https://www.patreon.com/FormaCAD/posts/print-alien-150-179008209">download the 3MF files</a>.</p>
 <div class="actions">
 <a class="button" href="#film"><svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path d="M2 1.7Q2 .6 3.2 1.3L13.7 7.4Q14.7 8 13.7 8.6L3.2 14.7Q2 15.4 2 14.3Z" fill="currentColor"/></svg> Watch film <small>0:38</small></a>
 <a class="try" href="#travel">Try the caliper <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12m-5-5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></a>
@@ -205,7 +207,7 @@ footer{padding:32px 0 48px;gap:20px;flex-wrap:wrap;color:var(--muted)}
 <output id="finishName" aria-live="polite">Lagoon</output>
 <button type="button" aria-label="Lagoon" aria-pressed="true" title="Lagoon" data-img="lagoon" data-alt="Lagoon caliper with a teal body and gold adjusters" style="--a:#48a59a;--b:#00655b"></button>
 <button type="button" aria-label="Lunar Silver" aria-pressed="false" title="Lunar Silver" data-img="lunar" data-alt="Silver caliper with graphite adjusters" style="--a:#eeeff2;--b:#89909b"></button>
-<button type="button" aria-label="Vermilion" aria-pressed="false" title="Vermilion" data-img="vermilion" data-alt="Vermilion caliper with dark red adjusters" style="--a:#ee5942;--b:#a11914"></button>
+<button type="button" aria-label="Vermilion" aria-pressed="false" title="Vermilion" data-img="vermilion" data-alt="Vermilion caliper with a burgundy slider and gold adjusters" style="--a:#ee5942;--b:#a11914"></button>
 </div>
 </figure>
 </div>
@@ -215,7 +217,7 @@ footer{padding:32px 0 48px;gap:20px;flex-wrap:wrap;color:var(--muted)}
 <div class="badges">
 <a class="badge ms" href="https://get.microsoft.com/installer/download/9MW9G4MGBXZL?referrer=appbadge&amp;cid=af095_web_top" aria-label="Install Alien Forma for Windows from the Microsoft Store"><img src="assets/store-en-dark.svg" alt="Get it from Microsoft Store" width="205" height="56"></a>
 <a class="badge" href="https://github.com/congestedai/Forma/releases/tag/v0.9.5"><img src="assets/github-white.svg" width="33" height="32" alt=""><span><small>View release on</small><strong>GitHub</strong></span></a>
-<a class="badge" href="https://www.patreon.com/c/FormaCAD"><img src="assets/patreon-white.svg" width="31" height="31" alt=""><span><small>Support us on</small><strong>Patreon</strong></span></a>
+<a class="badge" href="https://www.patreon.com/FormaCAD/posts/print-alien-150-179008209" aria-label="Caliper 3MF files for paid Patreon members"><img src="assets/patreon-white.svg" width="31" height="31" alt=""><span><small>Caliper files on</small><strong>Patreon</strong></span></a>
 </div>
 </section>
 <section id="film" class="dark pad">
@@ -230,11 +232,13 @@ footer{padding:32px 0 48px;gap:20px;flex-wrap:wrap;color:var(--muted)}
 <div class="range"><span>0 mm</span><input type="range" min="0" max="150" step="3" value="60" id="slider" aria-label="Jaw opening in millimeters" disabled><span>150 mm</span></div><p id="slideInfo">Slide to change the opening. Watch the gold depth rod extend by the same amount.</p><p class="muted"><a href="150/travel.csv" download>Download all 151 calculated positions (CSV)</a></p></div></section>
 <section class="dark pad"><div class="wrap pair"><img src="150/Fit.jpg?v=r6" alt="The jaws close against a 40 mm virtual ring" loading="lazy"><div class="copy"><div class="k">Geometry test &nbsp; / &nbsp; V3.21</div><h2>Check the fit.</h2><p>The outer jaws meet at zero and touch opposite sides of a 40 mm ring. On the uncompensated vernier, 50 intervals span 49 mm. That leaves a difference of 0.02 mm per interval compared with the main scale.</p><p class="muted">These are design dimensions. Check the zero and calibrate a printed tool against physical references before relying on it.</p></div></div></section>
 <section id="mcp" class="wrap"><div class="k">New in 0.9.5</div><h2>Inside Alien Forma 0.9.5</h2><div class="trio"><article><span class="number">01</span><h3>Edit the original cut.</h3><p>Ask an MCP assistant to find a feature in the history, inspect its dependencies and compare multiple views. Edit the step that made the cut.</p><p><a href="MCP.html">Connect an assistant ↗</a></p></article><article><span class="number">02</span><h3>Review the assembly.</h3><p>Switch between fabrication and a saved assembly. Inspect alignment and clearance along a path. Turn off overhang highlights in the 3D view.</p></article><article><span class="number">03</span><h3>Keep the color.</h3><p>Compare painted and bare surfaces. Export color in 3MF and choose materials in the slicer. Try separate color volumes when a slicer ignores painted faces.</p><p><a href="INSTALACAO.html#multicolor">Explore color export ↗</a></p></article></div></section>
-<section class="last pad"><div class="wrap">
+<section id="caliper-files" class="last pad"><div class="wrap">
 <div><div class="k">Lagoon &nbsp; / &nbsp; Lunar Silver &nbsp; / &nbsp; Vermilion</div>
 <h2>Three finishes. One design.</h2>
-<p class="muted">The film shows a digital assembly. Caliper files are separate.</p>
-<a class="button" href="#downloads">Get Alien Forma 0.9.5 ↑</a>
+<p>Paid Patreon members can download the <strong>150&nbsp;mm caliper V3.22</strong> in all three finishes. Each 3MF project includes all seven parts.</p>
+<p class="muted">Choose the uncompensated files or the version with dimensional compensation <strong>for PLA only</strong>.</p>
+<a class="button" href="https://www.patreon.com/FormaCAD/posts/print-alien-150-179008209"><img src="assets/patreon-white.svg" alt="" width="21" height="21">Get 3MF files on Patreon ↗</a>
+<p><a href="#downloads">Get Alien Forma 0.9.5 ↑</a></p>
 <p><a href="https://apps.microsoft.com/detail/9MW9G4MGBXZL?cid=af095_web_listing">Windows on Microsoft Store ↗</a>
 <a href="INSTALACAO.html#macos-and-linux-command-line">macOS &amp; Linux CLI ↗</a></p>
 <p><a href="https://www.patreon.com/FormaCAD/posts/alien-forma-0-9-178839304">Launch on Patreon ↗</a>

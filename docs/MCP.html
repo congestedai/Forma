@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Use Alien Forma with an MCP client | Alien Forma</title>
   <link rel="stylesheet" href="site.css">
-<script defer src="campaign.js?v=095"></script>
+<script defer src="campaign.js?v=26d1"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -19,11 +19,12 @@
 <p>If the client reports “Transport closed”, an assistant with permission to use an interactive local terminal can continue in the same chat through the official Forma connector. It checks the window and, after a confirmed model read, the document identity. Review the current state before retrying any interrupted edit. If the window is busy, leave the other agent connected. If the project changed or access is disabled, stop and check the intended project and permissions. A global MCP reload can affect other chats.</p>
 <p>If the assistant did not receive recovery instructions before the interruption, copy the connection again from the open window. For Codex, check <strong>Settings → MCP servers</strong> for <code>forma</code> or <code>forma_window_N</code>. Keep antivirus protection enabled.</p>
 <h2 id="codex-update">Copy and inspect the model</h2><p>In the target window, open MCP and choose Copy connection. Wait for confirmation, then paste into your current chat. If clipboard access fails, choose Select text and copy manually. Opening the panel alone only checks status.</p><p>Request <code>model_guide</code> with <code>{"topic":"menu"}</code> to find tools. Request <code>model_read</code> with <code>{"overview":true,"views":true}</code> to inspect bodies, features and multiple views. Check dependencies and the latest document identifiers before changing a feature.</p>
+<p>Alien Forma is <strong>free for personal, non-commercial use</strong>. No subscription is required. For commercial use, see the <a href="https://github.com/congestedai/Forma/blob/main/LICENSE.txt">license</a>.</p>
 <h2 id="windows--microsoft-store">Windows — Microsoft Store</h2>
 <p>Store package <strong>0.7.3.0 or later</strong> includes the forma.exe execution alias and its own Node runtime. It needs neither npm nor an external Node.js installation. Older Store packages still require the separate CLI. After installing the update, open a new terminal and generate the client configuration:</p>
 <pre><code class="language-powershell">forma mcp --print-config claude --port 4173
 </code></pre>
-<p>Replace 4173 with the port shown in Forma. Store version 0.9.5 uses the packaged console connector for the <code>forma.exe</code> alias. If the alias is unavailable, use <strong>MCP → Copy connection</strong> in the app. Store availability depends on certification and your device.</p>
+<p>Replace 4173 with the port shown in Forma. Store version 0.9.5 uses the packaged console connector for the <code>forma.exe</code> alias. If the alias is unavailable, use <strong>MCP → Copy connection</strong> in the app. Check the Microsoft Store listing for device compatibility.</p>
 <h2 id="portable-macos-and-linux">macOS and Linux CLI</h2>
 <p>For the separate CLI on macOS and Linux, see <a href="INSTALACAO.html">Installation</a>. Use the version matching your desktop build. The CLI needs Node.js 22.12 or newer and can run without a global install:</p>
 <pre><code class="language-json">{
